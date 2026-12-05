@@ -1,0 +1,27 @@
+{
+  "timezone": "America/New_York",
+  "freshness_days": 15,
+  "minimum_fit": 75,
+  "maximum_required_years": 4,
+  "sponsorship_allowed": [
+    "confirmed",
+    "historical"
+  ],
+  "fit_weights": {
+    "skills": 30,
+    "responsibilities": 25,
+    "achievements": 20,
+    "experience": 15,
+    "industry": 5,
+    "education": 5
+  },
+  "priority_weights": {
+    "fit": 35,
+    "sponsorship": 20,
+    "network": 20,
+    "hiring": 15,
+    "freshness": 10
+  },
+  "manual_only": true,
+  "paid_services": false
+}
