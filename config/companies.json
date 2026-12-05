@@ -2,7 +2,7 @@
   {
     "company": "Intrinsic",
     "industry": "AI",
-    "career_url": null,
+    "career_url": "https://www.intrinsic.ai/careers",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -12,7 +12,7 @@
   {
     "company": "Bose",
     "industry": "Consumer & Retail",
-    "career_url": null,
+    "career_url": "https://careers.bose.com/us/en/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -32,7 +32,7 @@
   {
     "company": "Wakefern Food Corp.",
     "industry": "Consumer & Retail",
-    "career_url": null,
+    "career_url": "https://www2.wakefern.com/careers/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -92,7 +92,7 @@
   {
     "company": "University of Maryland",
     "industry": "Education & Research",
-    "career_url": null,
+    "career_url": "https://uhr.umd.edu/work_at_umd",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -102,7 +102,7 @@
   {
     "company": "University of Minnesota",
     "industry": "Education & Research",
-    "career_url": null,
+    "career_url": "https://hr.umn.edu/jobs/Find-Job/Search-UMN-Jobs",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -112,7 +112,7 @@
   {
     "company": "Universal Creative",
     "industry": "Entertainment",
-    "career_url": null,
+    "career_url": "https://jobs.universalparks.com/universal-creative/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -122,7 +122,7 @@
   {
     "company": "Disney",
     "industry": "Entertainment",
-    "career_url": null,
+    "career_url": "https://www.disneycareers.com/en/search-jobs/jobsearch-results/?c=US",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -192,9 +192,9 @@
   {
     "company": "Authorium",
     "industry": "Software & Technology",
-    "career_url": null,
-    "adapter": "manual",
-    "board": "",
+    "career_url": "https://jobs.ashbyhq.com/Authorium",
+    "adapter": "ashby",
+    "board": "Authorium",
     "approved_for_fetch": false,
     "legacy": false,
     "notes": "Live validation pending"
@@ -202,7 +202,7 @@
   {
     "company": "OneMain Financial",
     "industry": "Financial Services",
-    "career_url": null,
+    "career_url": "https://jobs.onemainfinancial.com/search-jobs",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -222,7 +222,7 @@
   {
     "company": "S&P Global",
     "industry": "Financial Services",
-    "career_url": null,
+    "career_url": "https://careers.spglobal.com/jobs/categories",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -232,7 +232,7 @@
   {
     "company": "Bank of America",
     "industry": "Financial Services",
-    "career_url": null,
+    "career_url": "https://careers.bankofamerica.com/en-us/job-search",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -262,7 +262,7 @@
   {
     "company": "Webull",
     "industry": "Financial Services",
-    "career_url": null,
+    "career_url": "https://ats.rippling.com/webull/jobs",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -272,7 +272,7 @@
   {
     "company": "Matrix Global",
     "industry": "Financial Services",
-    "career_url": null,
+    "career_url": "https://www.matrix-globalservices.com/jobs/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -332,7 +332,7 @@
   {
     "company": "Child Mind Institute",
     "industry": "Healthcare & Life Sciences",
-    "career_url": null,
+    "career_url": "https://childmind.org/about-us/careers/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -342,7 +342,7 @@
   {
     "company": "Red Cross",
     "industry": "Healthcare & Life Sciences",
-    "career_url": null,
+    "career_url": "https://www.redcross.org/about-us/careers.html",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -362,7 +362,7 @@
   {
     "company": "Reveleer",
     "industry": "Healthcare & Life Sciences",
-    "career_url": null,
+    "career_url": "https://reveleer.breezy.hr/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -382,7 +382,7 @@
   {
     "company": "Amgen",
     "industry": "Healthcare & Life Sciences",
-    "career_url": null,
+    "career_url": "https://careers.amgen.com/en/search-jobs/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -422,7 +422,7 @@
   {
     "company": "Infosys",
     "industry": "IT Consulting & Professional Services",
-    "career_url": null,
+    "career_url": "https://www.infosys.com/careers/usa/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -432,7 +432,7 @@
   {
     "company": "Mphasis",
     "industry": "IT Consulting & Professional Services",
-    "career_url": null,
+    "career_url": "https://careers.mphasis.com/home/hot-jobs/location-search/usa.html",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -442,7 +442,7 @@
   {
     "company": "Vertiv",
     "industry": "IT Consulting & Professional Services",
-    "career_url": null,
+    "career_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -452,7 +452,7 @@
   {
     "company": "Teamficient",
     "industry": "IT Consulting & Professional Services",
-    "career_url": null,
+    "career_url": "https://teamficient.com/careers",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -512,7 +512,7 @@
   {
     "company": "Lucid Motors",
     "industry": "Mobility & Automotive",
-    "career_url": null,
+    "career_url": "https://lucidmotors.com/careers",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -522,9 +522,9 @@
   {
     "company": "Veo",
     "industry": "Mobility & Automotive",
-    "career_url": null,
-    "adapter": "manual",
-    "board": "",
+    "career_url": "https://job-boards.greenhouse.io/veocorporatecareers",
+    "adapter": "greenhouse",
+    "board": "veocorporatecareers",
     "approved_for_fetch": false,
     "legacy": false,
     "notes": "Live validation pending"
@@ -532,7 +532,7 @@
   {
     "company": "Zoox",
     "industry": "Mobility & Automotive",
-    "career_url": null,
+    "career_url": "https://zoox.com/careers",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -632,7 +632,7 @@
   {
     "company": "Nucor",
     "industry": "Semiconductors & Advanced Manufacturing",
-    "career_url": null,
+    "career_url": "https://jobs.nucor.com/search/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -652,7 +652,7 @@
   {
     "company": "SanDisk",
     "industry": "Semiconductors & Advanced Manufacturing",
-    "career_url": null,
+    "career_url": "https://www.sandisk.com/careers/jobs-at-sandisk",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -662,7 +662,7 @@
   {
     "company": "KLA",
     "industry": "Semiconductors & Advanced Manufacturing",
-    "career_url": null,
+    "career_url": "https://ask.kla-tencor.com/careers",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -672,7 +672,7 @@
   {
     "company": "Adobe Research",
     "industry": "Software & Technology",
-    "career_url": null,
+    "career_url": "https://research.adobe.com/careers/fulltime/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -762,7 +762,7 @@
   {
     "company": "Everpure",
     "industry": "Software & Technology",
-    "career_url": null,
+    "career_url": "https://www.everpuredata.com/company/careers/opportunities.html",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -832,7 +832,7 @@
   {
     "company": "Expedia",
     "industry": "Transportation",
-    "career_url": null,
+    "career_url": "https://careers.expediagroup.com/jobs/?filter%5Bcountry%5D=United+States",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -842,7 +842,7 @@
   {
     "company": "Carnival Cruises",
     "industry": "Transportation",
-    "career_url": null,
+    "career_url": "https://jobs.carnivalcorp.com/search-jobs",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -852,7 +852,7 @@
   {
     "company": "Royal Carribean",
     "industry": "Transportation",
-    "career_url": null,
+    "career_url": "https://careers.royalcaribbeangroup.com/careers/",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -872,7 +872,7 @@
   {
     "company": "PG&E",
     "industry": "Energy & Utilities",
-    "career_url": null,
+    "career_url": "https://jobs.pge.com/en/search-jobs",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
@@ -882,7 +882,7 @@
   {
     "company": "EPRI",
     "industry": "Energy & Utilities",
-    "career_url": null,
+    "career_url": "https://vhr-epri.wd1.myworkdayjobs.com/en-US/epricareers",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
