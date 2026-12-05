@@ -1,0 +1,942 @@
+[
+  {
+    "company": "Intrinsic",
+    "industry": "AI",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Bose",
+    "industry": "Consumer & Retail",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Walmart",
+    "industry": "Consumer & Retail",
+    "career_url": "https://careers.walmart.com/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Wakefern Food Corp.",
+    "industry": "Consumer & Retail",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Total Wine & More",
+    "industry": "Consumer & Retail",
+    "career_url": "https://careers.totalwine.com/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Amazon",
+    "industry": "E-commerce",
+    "career_url": "https://www.amazon.jobs/en/search",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Wayfair",
+    "industry": "E-commerce",
+    "career_url": "https://www.wayfair.com/careers/jobs",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "McGraw Hill",
+    "industry": "Education & Research",
+    "career_url": "https://mheducation.jibeapply.com/jobs",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Pearson",
+    "industry": "Education & Research",
+    "career_url": "https://pearson.jobs/locations/usa/jobs/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "University of Maryland",
+    "industry": "Education & Research",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "University of Minnesota",
+    "industry": "Education & Research",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Universal Creative",
+    "industry": "Entertainment",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Disney",
+    "industry": "Entertainment",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Barclays",
+    "industry": "Financial Services",
+    "career_url": "https://search.jobs.barclays/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Broadridge",
+    "industry": "Financial Services",
+    "career_url": "https://broadridge.wd5.myworkdayjobs.com/en-GB/Careers",
+    "adapter": "workday",
+    "board": "Careers",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Capital One",
+    "industry": "Financial Services",
+    "career_url": "https://www.capitalonecareers.com/search-jobs",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Fidelity Investments",
+    "industry": "Financial Services",
+    "career_url": "https://jobs.fidelity.com/en/jobs/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Goldman Sachs",
+    "industry": "Financial Services",
+    "career_url": "https://higher.gs.com/results",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Interactive Brokers",
+    "industry": "Financial Services",
+    "career_url": "https://job-boards.greenhouse.io/ibkr",
+    "adapter": "greenhouse",
+    "board": "ibkr",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Authorium",
+    "industry": "Software & Technology",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "OneMain Financial",
+    "industry": "Financial Services",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "TD Bank",
+    "industry": "Financial Services",
+    "career_url": "https://careers.td.com/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "S&P Global",
+    "industry": "Financial Services",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Bank of America",
+    "industry": "Financial Services",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "JPMorgan Chase",
+    "industry": "Financial Services",
+    "career_url": "https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Morgan Stanley",
+    "industry": "Financial Services",
+    "career_url": "https://www.morganstanley.com/careers/career-opportunities-search",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Webull",
+    "industry": "Financial Services",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Matrix Global",
+    "industry": "Financial Services",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Block (Square)",
+    "industry": "Financial Services",
+    "career_url": "https://block.xyz/careers/jobs",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Marsh McLennan",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://careers.marshmclennan.com/global/en/search-results",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "NCR Atleos",
+    "industry": "Software & Technology",
+    "career_url": "https://ncratleos.wd1.myworkdayjobs.com/ext_atleos_us",
+    "adapter": "workday",
+    "board": "ext_atleos_us",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Sony (PlayStation)",
+    "industry": "Gaming & Media",
+    "career_url": "https://careers.playstation.com/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "HiLabs",
+    "industry": "AI",
+    "career_url": "https://www.hilabs.com/careers/all-open-positions",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Child Mind Institute",
+    "industry": "Healthcare & Life Sciences",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Red Cross",
+    "industry": "Healthcare & Life Sciences",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Rochester Regional",
+    "industry": "Healthcare & Life Sciences",
+    "career_url": "https://careers.rochesterregional.org/jobs/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Reveleer",
+    "industry": "Healthcare & Life Sciences",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Ascension",
+    "industry": "Healthcare & Life Sciences",
+    "career_url": "https://jobs.ascension.org/us/en/search-results",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Amgen",
+    "industry": "Healthcare & Life Sciences",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Allegis Group",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://careers-allegisgroup.icims.com/jobs/search",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Capgemini",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://www.capgemini.com/us-en/join-us/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "PwC",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://jobs.us.pwc.com/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Infosys",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Mphasis",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Vertiv",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Teamficient",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Accenture",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://www.accenture.com/us-en/careers/jobsearch",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Deloitte",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://apply.deloitte.com/careers/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "EY",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://careers.ey.com/search/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Wipro",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://careers.wipro.com/content/Experienced-Professionals/?locale=en_US",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "BMW Group",
+    "industry": "Mobility & Automotive",
+    "career_url": "https://www.bmwgroup.jobs/us/en.html",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Lucid Motors",
+    "industry": "Mobility & Automotive",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Veo",
+    "industry": "Mobility & Automotive",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Zoox",
+    "industry": "Mobility & Automotive",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "GlobalFoundries",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://globalfoundries.wd1.myworkdayjobs.com/External",
+    "adapter": "workday",
+    "board": "External",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Applied Materials",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://www.appliedmaterials.com/us/en/careers.html",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "NVIDIA",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "adapter": "workday",
+    "board": "NVIDIAExternalCareerSite",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Qualcomm",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://careers.qualcomm.com/careers",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Ebara Technologies",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://www.ebaratech.com/about-ebara/hr/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Entegris",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers",
+    "adapter": "workday",
+    "board": "EntegrisCareers",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Intel",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://intel.wd1.myworkdayjobs.com/en-US/External",
+    "adapter": "workday",
+    "board": "External",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Lam Research",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://careers.lamresearch.com/careers",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Micron",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://www.micron.com/about/careers",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Nucor",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Texas Instruments",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://careers.ti.com/search-jobs/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "SanDisk",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "KLA",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Adobe Research",
+    "industry": "Software & Technology",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Kaseya",
+    "industry": "Software & Technology",
+    "career_url": "https://www.kaseya.com/careers/jobs/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Torq",
+    "industry": "AI",
+    "career_url": "https://job-boards.greenhouse.io/torq",
+    "adapter": "greenhouse",
+    "board": "torq",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "HPE",
+    "industry": "Software & Technology",
+    "career_url": "https://careers.hpe.com/us/en/search-results",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "IBM",
+    "industry": "Software & Technology",
+    "career_url": "https://www.ibm.com/careers/search",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Apple",
+    "industry": "Software & Technology",
+    "career_url": "https://www.apple.com/careers/us/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Databricks",
+    "industry": "Software & Technology",
+    "career_url": "https://www.databricks.com/company/careers/open-positions",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Google",
+    "industry": "Software & Technology",
+    "career_url": "https://www.google.com/about/careers/applications/jobs/results/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Meta",
+    "industry": "Software & Technology",
+    "career_url": "https://www.metacareers.com/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Everpure",
+    "industry": "Software & Technology",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Microsoft",
+    "industry": "Software & Technology",
+    "career_url": "https://apply.careers.microsoft.com/careers",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Salesforce",
+    "industry": "Software & Technology",
+    "career_url": "https://careers.salesforce.com/en/jobs/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "SAP",
+    "industry": "Software & Technology",
+    "career_url": "https://jobs.sap.com/go/USA/8806701/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Snowflake",
+    "industry": "Software & Technology",
+    "career_url": "https://careers.snowflake.com/us/en/search-results",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "NCR Voyix",
+    "industry": "Software & Technology",
+    "career_url": "https://ncr.wd1.myworkdayjobs.com/ext_us",
+    "adapter": "workday",
+    "board": "ext_us",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "DHL",
+    "industry": "Transportation",
+    "career_url": "https://careers.dhl.com/global/en/search-results",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Expedia",
+    "industry": "Transportation",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Carnival Cruises",
+    "industry": "Transportation",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Royal Carribean",
+    "industry": "Transportation",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Uber",
+    "industry": "Transportation",
+    "career_url": "https://www.uber.com/us/en/careers/list/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "PG&E",
+    "industry": "Energy & Utilities",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "EPRI",
+    "industry": "Energy & Utilities",
+    "career_url": null,
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": false,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Blend360",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://www.blend360.com/careers",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": true,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Cardinal Health",
+    "industry": "Healthcare & Life Sciences",
+    "career_url": "https://jobs.cardinalhealth.com/search/searchjobs",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": true,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Marketer.tech",
+    "industry": "Software & Technology",
+    "career_url": "https://careers.marketer.tech/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": true,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Staffer.ai",
+    "industry": "IT Consulting & Professional Services",
+    "career_url": "https://careers.staffer.ai/connect/dashboard",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": true,
+    "notes": "Live validation pending"
+  },
+  {
+    "company": "Yield Engineering Systems",
+    "industry": "Semiconductors & Advanced Manufacturing",
+    "career_url": "https://staging.yieldengineering.com/company/careers/",
+    "adapter": "manual",
+    "board": "",
+    "approved_for_fetch": false,
+    "legacy": true,
+    "notes": "Live validation pending"
+  }
+]
