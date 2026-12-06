@@ -13,7 +13,7 @@ concurrency:
 jobs:
   smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -24,3 +24,28 @@ jobs:
         run: python3 -m unittest discover -s tests
       - name: Test public HTTPS and job schema
         run: python3 network_live_probe.py
+      - name: Validate documented public feed samples
+        run: |
+          python3 - <<'PY'
+          import collections, json, time
+          from pathlib import Path
+          from qa_healthcheck import probe
+          supported = {"greenhouse", "lever", "ashby", "smartrecruiters"}
+          registry = json.loads(Path("config/companies.json").read_text())
+          counts = collections.Counter()
+          for i, company in enumerate(registry):
+              if company["adapter"] not in supported:
+                  continue
+              try:
+                  result = probe(company)
+                  status = result["status"]
+                  count = result.get("sample_count")
+              except Exception as exc:
+                  status = "BLOCKED_OR_FAILED"
+                  count = None
+                  result = {"error_type": type(exc).__name__}
+              counts[status] += 1
+              print(json.dumps({"route": i, "adapter": company["adapter"], "status": status, "sample_count": count, "error_type": result.get("error_type")}), flush=True)
+              time.sleep(1)
+          print(json.dumps({"sample_status_counts": dict(counts), "coverage_certified": False}), flush=True)
+          PY
