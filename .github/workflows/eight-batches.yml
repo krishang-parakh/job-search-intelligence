@@ -4,6 +4,11 @@ on:
     paths:
       - '.github/workflows/eight-batches.yml'
       - 'batch_collect.py'
+      - 'pipeline.py'
+      - 'test_batch_recovery.py'
+      - 'additional_adapters.py'
+      - 'extended_adapters.py'
+      - 'portal_discovery.py'
   schedule:
     - cron: '0 10 * * *'
   workflow_dispatch:
@@ -52,6 +57,7 @@ jobs:
           pattern: public-batch-*
           path: results
           merge-multiple: true
+      - run: python -m unittest test_batch_recovery
       - run: python batch_collect.py merge --output public-listings.json results/batch-*.json
       - uses: actions/upload-artifact@v4
         with:
