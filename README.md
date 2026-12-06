@@ -1,5 +1,3 @@
-# Job Search Intelligence v2.0
+# Job board collection and evidence review
 
-Core-first, manual operation, no additional paid services. See [QA_README.md](QA_README.md) for installation, testing, live-collection safety gates and the public-web evidence fallback. The 81-employer registry is in `config/companies.json`. Keep resumes, credentials, job databases and contacts local, not in GitHub. Gmail is excluded; relevant public recruiter and hiring intelligence are retained as optional enrichment.
-
-Core tests: `python -m unittest discover -s tests -v`. The healthcheck deliberately fails while exhaustive coverage remains unverified. The separate daily ChatGPT web-assisted search is paused pending production validation. Run `python network_preflight.py` to diagnose DNS before live validation. No paid integrations or automatic applications are enabled.
+A Python toolkit for public job-posting discovery, normalized storage, evidence review, deduplication, and optional spreadsheet synchronization. See [QA_README.md](QA_README.md) for installation and tests. Network collection is disabled by default. Only use reviewed, permitted public sources; report incomplete or blocked sources explicitly. Keep private configuration, resumes, contacts, credentials, and databases outside public repositories. No application submission or messaging.
