@@ -1,0 +1,65 @@
+name: Targeted parser diagnostics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/targeted-diagnostics.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        family: [workday, public_html, regression]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5'
+      - if: matrix.family == 'regression'
+        run: python3 -m unittest discover -s tests
+      - if: matrix.family != 'regression'
+        env:
+          FAMILY: ${{ matrix.family }}
+        run: |
+          python3 - <<'PY'
+          import json,os,subprocess,sys,time,collections,textwrap
+          from pathlib import Path
+          child=textwrap.dedent("""
+          import json,sys
+          from pipeline import fetch,clean
+          co=json.loads(sys.argv[1]);co['max_pages']=1
+          stream=None
+          try:
+              stream=fetch(co);j=next(stream,None)
+              print(json.dumps({'status':'READABLE' if j and j.get('requisition_id') and clean(j.get('description')) else 'EMPTY_OR_INCOMPLETE'}))
+          except Exception as e:
+              msg=str(e).lower()
+              if isinstance(e,PermissionError):
+                  category='ROBOTS_DISALLOWED' if 'disallows' in msg else 'ROBOTS_UNAVAILABLE_OR_DELAY'
+              elif 'no job links' in msg:category='NO_LISTING_LINKS'
+              elif 'structured metadata' in msg:category='MISSING_DETAIL_METADATA'
+              elif 'redirect' in msg:category='REDIRECT_REVIEW'
+              elif 'pagination' in msg:category='PAGINATION'
+              elif 'http' in type(e).__name__.lower():category='HTTP_ERROR'
+              else:category=type(e).__name__
+              print(json.dumps({'status':category}))
+          finally:
+              if stream is not None:stream.close()
+          """)
+          counts=collections.Counter()
+          for i,co in enumerate(json.loads(Path('config/companies.json').read_text())):
+              if co['adapter']!=os.environ['FAMILY']:continue
+              try:
+                  p=subprocess.run([sys.executable,'-c',child,json.dumps(co)],capture_output=True,text=True,timeout=20,check=True)
+                  row=json.loads(p.stdout.strip().splitlines()[-1])
+              except subprocess.TimeoutExpired:row={'status':'TIMEOUT'}
+              except Exception:row={'status':'DIAGNOSTIC_ERROR'}
+              counts[row['status']]+=1
+              print(json.dumps({'route':i,**row}),flush=True);time.sleep(1)
+          print(json.dumps({'counts':dict(counts),'exhaustive':False}),flush=True)
+          PY
