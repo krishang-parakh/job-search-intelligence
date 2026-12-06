@@ -53,5 +53,16 @@ jobs:
               assert total>0
               assert c.execute('select count(*) from reviews').fetchone()[0]==0
               print(json.dumps({'counts':dict(totals),'unique_live_records':total,'repeat_ingestion_no_duplicates':True,'eligibility_review_performed':False,'coverage_certified':False}))
+              export=[]
+              for row in c.execute('select * from jobs'):
+                  export.append({k:row[k] for k in ('company','requisition_id','title','location','employment_type','department','official_url','source_url','description','original_posted','date_confidence','active_status','active_evidence','source_kind')})
+              Path('public-listings.json').write_text(json.dumps(export,ensure_ascii=False))
               c.close()
           PY
+      - name: Export public listings only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public-listings
+          path: public-listings.json
+          retention-days: 1
+          if-no-files-found: error
