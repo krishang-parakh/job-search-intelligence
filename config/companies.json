@@ -3,11 +3,15 @@
     "company": "Intrinsic",
     "industry": "AI",
     "career_url": "https://www.intrinsic.ai/careers?454b5589_page=1",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "greenhouse",
+    "board": "intrinsicrobotics",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Assumed Alphabet-origin robotics company Intrinsic AI."
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Assumed Alphabet-origin robotics company Intrinsic AI. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://job-boards.greenhouse.io/intrinsicrobotics",
+    "scope_pending": "Confirm employer identity",
+    "route_evidence_url": "https://job-boards.greenhouse.io/intrinsicrobotics",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Bose",
@@ -47,11 +51,14 @@
     "company": "Total Wine & More",
     "industry": "Consumer & Retail",
     "career_url": "https://careers.totalwine.com/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "twm",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://totalwine.wd1.myworkdayjobs.com/en-US/twm",
+    "route_evidence_url": "https://totalwine.wd1.myworkdayjobs.com/en-US/twm",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Amazon",
@@ -79,21 +86,27 @@
     "company": "McGraw Hill",
     "industry": "Education & Research",
     "career_url": "https://mheducation.jibeapply.com/jobs",
-    "adapter": "manual",
+    "adapter": "jibe",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://careers.mheducation.com/jobs",
+    "route_evidence_url": "https://careers.mheducation.com/jobs",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Pearson",
     "industry": "Education & Research",
     "career_url": "https://pearson.jobs/locations/usa/jobs/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "oracle",
+    "board": "CX_2",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs",
+    "route_evidence_url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "University of Maryland",
@@ -120,11 +133,15 @@
     "company": "Universal Creative",
     "industry": "Entertainment",
     "career_url": "https://jobs.universalparks.com/universal-creative/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "smartrecruiters",
+    "board": "NBCUniversal3",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://careers.smartrecruiters.com/NBCUniversal3",
+    "scope_pending": "Universal Creative only; broader NBCUniversal board candidate",
+    "route_evidence_url": "https://careers.smartrecruiters.com/NBCUniversal3",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Disney",
@@ -143,11 +160,14 @@
     "company": "Barclays",
     "industry": "Financial Services",
     "career_url": "https://search.jobs.barclays/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "External_Career_Site_Barclays",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays",
+    "route_evidence_url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Broadridge",
@@ -199,11 +219,18 @@
     "company": "Interactive Brokers",
     "industry": "Financial Services",
     "career_url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL",
-    "adapter": "dayforce",
-    "board": "ibgllc/CANDIDATEPORTAL",
+    "adapter": "public_html",
+    "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Official company career portal points to Dayforce (web audit); adapter not implemented. No live verification."
+    "notes": "Official company career portal points to Dayforce (web audit); adapter not implemented. No live verification. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL",
+    "scope_pending": "Generic HTML candidate; JavaScript and pagination unverified",
+    "job_link_regex": "(?i)^/(?:en-us/)?ibgllc/candidateportal/jobs/\\d+/?$",
+    "next_selector": "a[rel=\"next\"], a.pagination-next, a[title=\"Next Page\"]",
+    "max_pages": 30,
+    "route_evidence_url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Authorium",
@@ -219,11 +246,14 @@
     "company": "OneMain Financial",
     "industry": "Financial Services",
     "career_url": "https://jobs.onemainfinancial.com/search-jobs",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "OneMainCareers",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://myhrhome.wd1.myworkdayjobs.com/en-US/OneMainCareers",
+    "route_evidence_url": "https://myhrhome.wd1.myworkdayjobs.com/en-US/OneMainCareers",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "TD Bank",
@@ -240,11 +270,15 @@
     "company": "S&P Global",
     "industry": "Financial Services",
     "career_url": "https://careers.spglobal.com/jobs/categories",
-    "adapter": "manual",
+    "adapter": "jibe",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://careers.spglobal.com/jobs",
+    "scope_pending": "Confirm Jibe endpoint and site identity",
+    "route_evidence_url": "https://careers.spglobal.com/jobs",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Bank of America",
@@ -262,11 +296,15 @@
     "company": "JPMorgan Chase",
     "industry": "Financial Services",
     "career_url": "https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "oracle",
+    "board": "CX_1001",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
+    "scope_pending": "Check additional CX_1002 site and US scope",
+    "route_evidence_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Morgan Stanley",
@@ -306,21 +344,27 @@
     "company": "Block (Square)",
     "industry": "Financial Services",
     "career_url": "https://block.xyz/careers/jobs",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "greenhouse",
+    "board": "block",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://job-boards.greenhouse.io/block",
+    "scope_pending": "Square business unit only",
+    "route_evidence_url": "https://job-boards.greenhouse.io/block",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Marsh McLennan",
     "industry": "IT Consulting & Professional Services",
     "career_url": "https://careers.marshmclennan.com/global/en/search-results",
-    "adapter": "manual",
+    "adapter": "phenom",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "route_evidence_url": "https://careers.marshmclennan.com/global/en/search-results",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "NCR Atleos",
@@ -404,11 +448,14 @@
     "company": "Ascension",
     "industry": "Healthcare & Life Sciences",
     "career_url": "https://jobs.ascension.org/us/en/search-results",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "oracle",
+    "board": "CX_1004",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/jobs",
+    "route_evidence_url": "https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/jobs",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Amgen",
@@ -440,11 +487,18 @@
     "company": "Capgemini",
     "industry": "IT Consulting & Professional Services",
     "career_url": "https://www.capgemini.com/us-en/join-us/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://careers.capgemini.com/search/",
+    "scope_pending": "Generic HTML candidate; JavaScript and pagination unverified",
+    "job_link_regex": "^/job/[^/]+/\\d+/?$",
+    "next_selector": "a[rel=\"next\"], a.pagination-next, a[title=\"Next Page\"]",
+    "max_pages": 30,
+    "route_evidence_url": "https://careers.capgemini.com/search/",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "PwC",
@@ -480,11 +534,14 @@
     "company": "Vertiv",
     "industry": "IT Consulting & Professional Services",
     "career_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "oracle",
+    "board": "CX",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
+    "route_evidence_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Teamficient",
@@ -512,41 +569,69 @@
     "company": "Deloitte",
     "industry": "IT Consulting & Professional Services",
     "career_url": "https://apply.deloitte.com/careers/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://jobsus.deloitte.com/jobs/",
+    "scope_pending": "Generic HTML candidate; JavaScript and pagination unverified",
+    "job_link_regex": "^/[^/]+/[^/]+/[A-Fa-f0-9]{32}/job/?$",
+    "next_selector": "a[rel=\"next\"], a.pagination-next, a[title=\"Next Page\"]",
+    "max_pages": 30,
+    "route_evidence_url": "https://jobsus.deloitte.com/jobs/",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "EY",
     "industry": "IT Consulting & Professional Services",
     "career_url": "https://careers.ey.com/search/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://careers.ey.com/search/",
+    "scope_pending": "Generic HTML candidate; JavaScript and pagination unverified",
+    "job_link_regex": "^/ey/job/[^/]+/\\d+/?$",
+    "next_selector": "a[rel=\"next\"], a.pagination-next, a[title=\"Next Page\"]",
+    "max_pages": 30,
+    "route_evidence_url": "https://careers.ey.com/search/",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Wipro",
     "industry": "IT Consulting & Professional Services",
     "career_url": "https://careers.wipro.com/content/Experienced-Professionals/?locale=en_US",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://careers.wipro.com/search/",
+    "scope_pending": "Generic HTML candidate; JavaScript and pagination unverified",
+    "job_link_regex": "^/job/[^/]+/\\d+-en_US/?$",
+    "next_selector": "a[rel=\"next\"], a.pagination-next, a[title=\"Next Page\"]",
+    "max_pages": 30,
+    "route_evidence_url": "https://careers.wipro.com/search/",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "BMW Group",
     "industry": "Mobility & Automotive",
     "career_url": "https://www.bmwgroup.jobs/us/en.html",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://www.bmwgroup.jobs/us/en/jobs.html",
+    "scope_pending": "Generic HTML candidate; JavaScript and pagination unverified",
+    "job_link_regex": "^/(?:us/)?en/jobfinder/job-description-copy\\.\\d+\\.html$",
+    "next_selector": "a[rel=\"next\"], a.pagination-next, a[title=\"Next Page\"]",
+    "max_pages": 30,
+    "route_evidence_url": "https://www.bmwgroup.jobs/us/en/jobs.html",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Lucid Motors",
@@ -660,11 +745,13 @@
     "company": "Lam Research",
     "industry": "Semiconductors & Advanced Manufacturing",
     "career_url": "https://careers.lamresearch.com/careers",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "eightfold",
+    "board": "lamresearch.com",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "route_evidence_url": "https://careers.lamresearch.com/careers",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Micron",
@@ -694,11 +781,14 @@
     "company": "Texas Instruments",
     "industry": "Semiconductors & Advanced Manufacturing",
     "career_url": "https://careers.ti.com/search-jobs/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "oracle",
+    "board": "CX",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
+    "route_evidence_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "SanDisk",
@@ -727,14 +817,18 @@
     "company": "Adobe Research",
     "industry": "Software & Technology",
     "career_url": "https://research.adobe.com/careers/fulltime/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "external_experienced",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Adobe-wide Workday board is broader than Adobe Research; team-specific scope filter required.",
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Adobe-wide Workday board is broader than Adobe Research; team-specific scope filter required. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
     "additional_board_candidates": [
       "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced"
-    ]
+    ],
+    "feed_url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+    "scope_pending": "Adobe Research team only",
+    "route_evidence_url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Kaseya",
@@ -785,24 +879,34 @@
     "company": "Apple",
     "industry": "Software & Technology",
     "career_url": "https://www.apple.com/careers/us/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://jobs.apple.com/en-us/search?location=united-states-USA",
+    "scope_pending": "Generic HTML candidate; JavaScript and pagination unverified",
+    "job_link_regex": "^/en-us/details/\\d+(?:-\\d+)?/[^/]+/?$",
+    "next_selector": "a[rel=\"next\"], a.pagination-next, a[title=\"Next Page\"]",
+    "max_pages": 30,
+    "route_evidence_url": "https://jobs.apple.com/en-us/search?location=united-states-USA",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Databricks",
     "industry": "Software & Technology",
     "career_url": "https://www.databricks.com/company/careers/open-positions",
-    "adapter": "public_html",
-    "board": "",
+    "adapter": "greenhouse",
+    "board": "databricks",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
     "job_link_regex": "^/company/careers/[^/]+/[^/]+-\\d+/?$",
     "next_selector": "a[rel=\"next\"]",
-    "max_pages": 100
+    "max_pages": 100,
+    "feed_url": "https://job-boards.greenhouse.io/databricks",
+    "route_evidence_url": "https://job-boards.greenhouse.io/databricks",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Google",
@@ -840,11 +944,13 @@
     "company": "Microsoft",
     "industry": "Software & Technology",
     "career_url": "https://apply.careers.microsoft.com/careers",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "eightfold",
+    "board": "microsoft.com",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "route_evidence_url": "https://apply.careers.microsoft.com/careers",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Salesforce",
@@ -862,21 +968,30 @@
     "company": "SAP",
     "industry": "Software & Technology",
     "career_url": "https://jobs.sap.com/go/USA/8806701/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "feed_url": "https://jobs.sap.com/en/jobs/",
+    "scope_pending": "Generic HTML candidate; JavaScript and pagination unverified; legacy board also required",
+    "job_link_regex": "^/en/jobs/\\d+/[^/]+/?$",
+    "next_selector": "a[rel=\"next\"], a.pagination-next, a[title=\"Next Page\"]",
+    "max_pages": 30,
+    "route_evidence_url": "https://jobs.sap.com/en/jobs/",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Snowflake",
     "industry": "Software & Technology",
     "career_url": "https://careers.snowflake.com/us/en/search-results",
-    "adapter": "manual",
+    "adapter": "phenom",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "route_evidence_url": "https://careers.snowflake.com/us/en/search-results",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "NCR Voyix",
@@ -892,11 +1007,13 @@
     "company": "DHL",
     "industry": "Transportation",
     "career_url": "https://careers.dhl.com/global/en/search-results",
-    "adapter": "manual",
+    "adapter": "phenom",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Candidate route; public live schema, pagination, site permission and US coverage unverified.",
+    "route_evidence_url": "https://careers.dhl.com/global/en/search-results",
+    "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
   },
   {
     "company": "Expedia",

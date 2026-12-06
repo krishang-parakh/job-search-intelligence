@@ -86,7 +86,12 @@ def fetch(company):
     if a=='greenhouse':
         api=f'https://boards-api.greenhouse.io/v1/boards/{b}/jobs'; raw=http_json(api,{'content':'true'})
         if not isinstance(raw.get('jobs'),list):raise ValueError('Invalid Greenhouse response')
+        total=raw.get('meta',{}).get('total')
+        if total is not None and (type(total) is not int or total!=len(raw['jobs'])):raise ValueError('Greenhouse count mismatch; incomplete board')
+        seen=set()
         for j in raw['jobs']:
+            if not j.get('id') or j['id'] in seen:raise ValueError('Missing or duplicate Greenhouse posting ID')
+            seen.add(j['id'])
             yield dict(company=n,requisition_id=str(j.get('requisition_id') or j['id']),title=j['title'],location=j.get('location',{}).get('name',''),official_url=j.get('absolute_url'),source_url=api,description=j.get('content'),original_posted='',date_confidence='unknown',active_status='listed',active_evidence=api,source_kind='greenhouse')
     elif a=='lever':
         api=f'https://api.lever.co/v0/postings/{b}'; skip=0; seen=set()
@@ -96,16 +101,21 @@ def fetch(company):
             for j in raw:
                 if j['id'] in seen:raise ValueError('Repeated Lever posting; pagination incomplete')
                 seen.add(j['id'])
-                yield dict(company=n,requisition_id=j['id'],title=j['text'],location=j.get('categories',{}).get('location',''),department=j.get('categories',{}).get('department',''),employment_type=j.get('categories',{}).get('commitment',''),official_url=j.get('hostedUrl'),source_url=api,description=j.get('descriptionPlain') or j.get('description'),active_status='listed',active_evidence=api,source_kind='lever')
+                desc='\n'.join(str(x) for x in [j.get('descriptionPlain') or j.get('description'), *[str(k.get('text') or '')+' '+str(k.get('content') or '') for k in j.get('lists',[])],j.get('additionalPlain') or j.get('additional')] if x)
+                yield dict(company=n,requisition_id=j['id'],title=j['text'],location=j.get('categories',{}).get('location',''),department=j.get('categories',{}).get('department',''),employment_type=j.get('categories',{}).get('commitment',''),official_url=j.get('hostedUrl'),source_url=api,description=desc,active_status='listed',active_evidence=api,source_kind='lever')
             if len(raw)<100:break
             skip+=len(raw)
             if skip>=10000:raise ValueError('Pagination cap reached; review manually')
     elif a=='ashby':
         api=f'https://api.ashbyhq.com/posting-api/job-board/{b}'; raw=http_json(api)
         if not isinstance(raw.get('jobs'),list):raise ValueError('Invalid Ashby response')
+        seen=set()
         for j in raw['jobs']:
             if j.get('isListed') is False:continue
-            yield dict(company=n,requisition_id=j.get('id') or '',title=j['title'],location=j.get('location',''),department=j.get('department',''),employment_type=j.get('employmentType',''),official_url=j.get('jobUrl'),source_url=api,description=j.get('descriptionPlain') or j.get('descriptionHtml'),original_posted='',date_confidence='unknown',active_status='listed',active_evidence=api,source_kind='ashby')
+            key=j.get('id') or j.get('jobUrl')
+            if not key or key in seen:raise ValueError('Missing or duplicate Ashby posting ID')
+            seen.add(key)
+            yield dict(company=n,requisition_id=key,title=j['title'],location=j.get('location',''),department=j.get('department',''),employment_type=j.get('employmentType',''),official_url=j.get('jobUrl'),source_url=api,description=j.get('descriptionPlain') or j.get('descriptionHtml'),original_posted='',date_confidence='unknown',active_status='listed',active_evidence=api,source_kind='ashby')
     elif a=='workday':
         # Public career-site frontend endpoint; requires per-employer permission and smoke test.
         from urllib.parse import urlsplit
@@ -117,9 +127,11 @@ def fetch(company):
         while True:
             raw=http_json(api+'/jobs',payload={'appliedFacets':{},'limit':20,'offset':offset,'searchText':''})
             postings=raw.get('jobPostings'); total=raw.get('total')
-            if not isinstance(postings,list) or type(total) is not int or total<0:raise ValueError('Invalid Workday response')
-            if expected is None:expected=total
-            elif expected!=total:raise ValueError('Workday total changed during pagination')
+            if not isinstance(postings,list) or len(postings)>20:raise ValueError('Invalid Workday response')
+            if expected is None:
+                if type(total) is not int or total<0:raise ValueError('Missing first-page Workday total')
+                expected=total
+            elif total not in (None,0,expected):raise ValueError('Workday total changed during pagination')
             if not postings:
                 if offset<expected:raise ValueError('Workday pagination ended prematurely')
                 break
@@ -137,6 +149,9 @@ def fetch(company):
     elif a in ('smartrecruiters','amazon'):
         import additional_adapters as adapters
         yield from getattr(adapters,a)(company,http_json)
+    elif a in ('oracle','phenom','jibe','eightfold'):
+        import extended_adapters as adapters
+        yield from getattr(adapters,a)(company,http_json)
     elif a=='public_html':
         from portal_discovery import discover
         yield from discover(company)
@@ -150,7 +165,7 @@ def scan(c,live=False,run_id=None):
         run=run_id;start=record['started_at']
     else:
         run=uuid.uuid4().hex;start=now();c.execute('INSERT INTO runs VALUES (?,?,?,NULL)',(run,start,int(live)));c.commit()
-    supported=('greenhouse','lever','ashby','workday','public_html','smartrecruiters','amazon')
+    supported=('greenhouse','lever','ashby','workday','public_html','smartrecruiters','amazon','oracle','phenom','jibe','eightfold')
     for co in COMPANIES:
         n=co['company']; a=co['adapter']; count=0
         if c.execute('SELECT 1 FROM coverage WHERE run_id=? AND company=?',(run,n)).fetchone():continue

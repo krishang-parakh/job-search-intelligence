@@ -1,6 +1,6 @@
 # Job Search Intelligence v2.0 — core-first QA
 
-No additional paid services. Gmail is excluded. Public-web recruiter discovery, job-linked hiring intelligence, LinkedIn CSV referrals and draft outreach remain optional enrichment; none is required for job eligibility. No email sending or application submission. Python execution remains manual; a separately authorized daily ChatGPT web-assisted task was enabled for the 94-employer registry. This task does not run the Python collector.
+No additional paid services. Gmail is excluded. Public-web recruiter discovery, job-linked hiring intelligence, LinkedIn CSV referrals and draft outreach remain optional enrichment; none is required for job eligibility. No email sending or application submission. Python execution remains manual; a separately authorized daily ChatGPT web-assisted task is paused for the 94-employer registry. This task does not run the Python collector.
 
 ## Install and test
 
@@ -12,7 +12,7 @@ python -m unittest discover -s tests -v
 python qa_healthcheck.py
 ```
 
-The offline health check deliberately exits nonzero while live coverage is not certified. The test suite passes 88 tests on the 2026-12-05 local build. All tests use synthetic fixtures; see the separate real-data smoke test record. Direct HTTP DNS resolution was blocked in the authoring runtime. Do not treat a passing fixture suite as verification of live websites.
+The offline health check deliberately exits nonzero while live coverage is not certified. Earlier December 5, 2026 baseline passed 88 tests; see latest patch below. All tests use synthetic fixtures; see the separate real-data smoke test record. Direct HTTP DNS resolution was blocked in the authoring runtime. Do not treat a passing fixture suite as verification of live websites.
 
 ## Core execution
 
@@ -38,3 +38,7 @@ P0 update: Walmart, Salesforce, Bank of America, HPE, Accenture and Qualcomm emp
 
 ## Parallel P0 patch
 Amazon and SmartRecruiters public endpoint candidates are now implemented, with conservative pagination and description checks. Blend360 and SanDisk have employer-branded SmartRecruiters evidence. Total parser mappings: 47/94, including 13 unverified HTML candidates; no new live approvals. 101 offline tests pass. Live API access, source permissions and exhaustive collection remain unverified. The scheduler stays paused.
+
+## ATS expansion (December 5, 2026)
+74/94 candidate mappings: 28 Workday, 8 Greenhouse, 20 generic HTML, 5 Oracle, 3 SmartRecruiters, 3 Phenom, 2 Jibe, 2 Eightfold, 1 each Amazon, Lever, Ashby. 20 unmapped. Four new community-documented API families are implemented as conservative candidate parsers; generic HTML requires verified link patterns, JSON-LD and pagination. No live approval flags changed. Scope-limited parent-company boards and ambiguous frontend identities require manual confirmation before promotion. Workday handles first-page-only totals; Greenhouse detects mismatched totals and duplicate postings; Lever includes qualification and additional sections; Ashby handles URL identity fallback and duplicate detection. Protocol reference: https://github.com/danielhagever/job-board-apis and official vendor public posting docs. Live schema, permissions, scope and pagination remain unverified; no source is certified exhaustive. Daily schedule remains paused.
+Latest regression: 118/118 passed. Fresh isolated database: two scans, 188 coverage rows, zero network calls, zero jobs; all employers remained not started under the approval gate. DNS preflight failed 5/5 hosts.

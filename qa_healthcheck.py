@@ -5,7 +5,7 @@ from urllib.parse import urlparse, urljoin
 from urllib.robotparser import RobotFileParser
 ROOT=Path(__file__).resolve().parent
 AGENT='JobSearchIntelligenceQA/2.0'
-SUPPORTED={'greenhouse','ashby','lever','workday','public_html','smartrecruiters','amazon'}
+SUPPORTED={'greenhouse','ashby','lever','workday','public_html','smartrecruiters','amazon','oracle','phenom','jibe','eightfold'}
 JSON_FEEDS={'greenhouse','ashby','lever'}
 
 def checked_get(url, session):
@@ -35,7 +35,7 @@ def probe(co):
         if a=='greenhouse':url=f'https://boards-api.greenhouse.io/v1/boards/{b}/jobs?content=true'
         elif a=='ashby':url=f'https://api.ashbyhq.com/posting-api/job-board/{b}'
         elif a=='lever':url=f'https://api.lever.co/v0/postings/{b}?mode=json&limit=100&skip=0'
-        if a in ('workday','smartrecruiters','amazon'):
+        if a in ('workday','smartrecruiters','amazon','oracle','phenom','jibe','eightfold'):
             # Use the actual collector and consume one detail only. Never certify pagination from a sample.
             from pipeline import fetch
             stream=fetch(co)
