@@ -1,0 +1,24 @@
+{
+  "Bank of America": {
+    "slug": "bank-of-america",
+    "aliases": [],
+    "evidence": "https://jobseveryhour.com/companies/bank-of-america/"
+  },
+  "Micron": {
+    "slug": "micron-technology",
+    "aliases": [
+      "Micron Technology"
+    ],
+    "evidence": "https://jobseveryhour.com/companies/micron-technology/"
+  },
+  "Applied Materials": {
+    "slug": "applied-materials",
+    "aliases": [],
+    "evidence": "https://jobseveryhour.com/companies/applied-materials/"
+  },
+  "NVIDIA": {
+    "slug": "nvidia",
+    "aliases": [],
+    "evidence": "https://jobseveryhour.com/companies/nvidia/"
+  }
+}
