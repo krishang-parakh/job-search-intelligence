@@ -134,6 +134,9 @@ def fetch(company):
             offset+=len(postings)
             if offset>=expected:break
             if offset>=10000:raise ValueError('Workday pagination cap reached')
+    elif a in ('smartrecruiters','amazon'):
+        import additional_adapters as adapters
+        yield from getattr(adapters,a)(company,http_json)
     elif a=='public_html':
         from portal_discovery import discover
         yield from discover(company)
@@ -147,7 +150,7 @@ def scan(c,live=False,run_id=None):
         run=run_id;start=record['started_at']
     else:
         run=uuid.uuid4().hex;start=now();c.execute('INSERT INTO runs VALUES (?,?,?,NULL)',(run,start,int(live)));c.commit()
-    supported=('greenhouse','lever','ashby','workday','public_html')
+    supported=('greenhouse','lever','ashby','workday','public_html','smartrecruiters','amazon')
     for co in COMPANIES:
         n=co['company']; a=co['adapter']; count=0
         if c.execute('SELECT 1 FROM coverage WHERE run_id=? AND company=?',(run,n)).fetchone():continue

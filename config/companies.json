@@ -57,11 +57,13 @@
     "company": "Amazon",
     "industry": "E-commerce",
     "career_url": "https://www.amazon.jobs/en/search",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "amazon",
+    "board": "www.amazon.jobs",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate public endpoint; live schema and access pending, no approval.",
+    "route_evidence_url": "https://www.amazon.jobs/en/search",
+    "feed_url": "https://www.amazon.jobs/en/search.json"
   },
   {
     "company": "Wayfair",
@@ -702,11 +704,13 @@
     "company": "SanDisk",
     "industry": "Semiconductors & Advanced Manufacturing",
     "career_url": "https://www.sandisk.com/careers/jobs-at-sandisk",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "smartrecruiters",
+    "board": "Sandisk",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Candidate public endpoint; live schema and access pending, no approval.",
+    "route_evidence_url": "https://jobs.smartrecruiters.com/Sandisk/744000120859278-logistics-bi-analyst-",
+    "feed_url": "https://api.smartrecruiters.com/v1/companies/Sandisk/postings"
   },
   {
     "company": "KLA",
@@ -968,11 +972,13 @@
     "company": "Blend360",
     "industry": "IT Consulting & Professional Services",
     "career_url": "https://www.blend360.com/careers",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "smartrecruiters",
+    "board": "Blend360",
     "approved_for_fetch": false,
     "legacy": true,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate public endpoint; live schema and access pending, no approval.",
+    "route_evidence_url": "https://jobs.smartrecruiters.com/Blend360/744000159481699-entry-level-marketing-operations",
+    "feed_url": "https://api.smartrecruiters.com/v1/companies/Blend360/postings"
   },
   {
     "company": "Cardinal Health",

@@ -5,6 +5,7 @@ from urllib.parse import urlsplit
 
 DOL_SOURCE='https://www.dol.gov/agencies/eta/foreign-labor/performance'
 NEGATIVE=(r'\b(?:no|without)\s+(?:employment\s+|work\s+|visa\s+|immigration\s+)?sponsorship\b',r'\b(?:will not|cannot|can not|does not|do not|unable to|not able to)\s+(?:provide\s+|offer\s+|support\s+)?(?:employment\s+|work\s+|visa\s+|immigration\s+)?sponsor(?:ship)?\b',r'\bsponsorship\s+(?:is\s+)?(?:not available|not provided|not offered|unavailable)\b',r'\b(?:u\.?s\.?|united states)\s+citizens?\s+only\b',r'\b(?:must|are required to)\s+be\s+(?:a\s+)?(?:u\.?s\.?|united states)\s+citizen\b')
+NEGATIVE += (r'\bwithout\s+(?:the\s+)?(?:need\s+for\s+)?(?:current\s+or\s+future\s+|now\s+or\s+in\s+the\s+future\s+|employer\s+|visa\s+)*sponsorship\b', r'\b(?:not|no longer)\s+(?:eligible\s+for|able\s+to\s+receive)\s+(?:visa\s+)?sponsorship\b', r'\bsponsorship\s+(?:now\s+or\s+in\s+the\s+future\s+)?(?:will\s+not\s+be|is\s+not)\s+(?:available|provided|offered)\b')
 POSITIVE=(r'\b(?:will|may|can)\s+(?:consider|provide|offer|support)\s+(?:employment\s+|work\s+|visa\s+|immigration\s+|h-?1b\s+)?sponsorship\b',r'\b(?:visa|immigration|employment|h-?1b)\s+sponsorship\s+(?:is\s+)?(?:available|offered|considered)\b')
 
 def signals(description):
