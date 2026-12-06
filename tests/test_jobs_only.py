@@ -24,7 +24,7 @@ class JobOnly(unittest.TestCase):
         r=self.review();jid=r['job_id']
         with patch.object(p,'DATA',self.root):
             p.scan(self.c);a=p.report(self.c);self.assertEqual([x['job_id'] for x in a['new_jobs']],[jid]);self.assertFalse(a['coverage_complete'])
-            self.assertEqual(len(a['coverage']),94);p.mark_reported(self.c,[jid]);self.c.close();self.c=p.db(self.root/'qa.db');p.scan(self.c);self.review();b=p.report(self.c);self.assertFalse(b['new_jobs']);self.assertFalse(b['coverage_complete']);self.assertEqual(self.c.execute('select count(*) from coverage').fetchone()[0],188)
+            self.assertEqual(len(a['coverage']),81);p.mark_reported(self.c,[jid]);self.c.close();self.c=p.db(self.root/'qa.db');p.scan(self.c);self.review();b=p.report(self.c);self.assertFalse(b['new_jobs']);self.assertFalse(b['coverage_complete']);self.assertEqual(self.c.execute('select count(*) from coverage').fetchone()[0],162)
     def test_incomplete_sources_not_zero(self):
         with patch.object(p,'DATA',self.root):p.scan(self.c);r=p.report(self.c)
         self.assertFalse(r['coverage_complete']);self.assertTrue(all(x['count']=='' for x in r['coverage']))

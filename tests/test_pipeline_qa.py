@@ -24,8 +24,8 @@ class PipelineQA(unittest.TestCase):
         jid=self.job(description='We do not offer visa sponsorship.')
         self.assertEqual(self.review(jid)['queue'],'verification')
     def test_registry_unique_complete(self):
-        self.assertEqual(len(p.COMPANIES), 94)
-        self.assertEqual(len({r['company'].casefold() for r in p.COMPANIES}), 94)
+        self.assertEqual(len(p.COMPANIES), 81)
+        self.assertEqual(len({r['company'].casefold() for r in p.COMPANIES}), 81)
         self.assertTrue(all(r['career_url'].startswith('https://') for r in p.COMPANIES))
     def test_weights(self):
         self.assertEqual(sum(p.RULES['fit_weights'].values()),100)
@@ -39,7 +39,7 @@ class PipelineQA(unittest.TestCase):
     def test_no_network_when_unapproved(self):
         with patch.object(p,'fetch',side_effect=AssertionError('unexpected network')) as f:
             result=p.scan(self.c,True)
-        f.assert_not_called(); self.assertEqual(result['coverage'],{'Not Started':94})
+        f.assert_not_called(); self.assertEqual(result['coverage'],{'Not Started':81})
     def test_greenhouse_schema(self):
         with patch.object(p,'http_json',return_value={'jobs':[{'id':123,'title':'Fixture','location':{'name':'US'},'absolute_url':'https://example.invalid/job','content':'<p>SQL</p>','updated_at':'2026-12-01'}]}):
             result=list(p.fetch(self.company('greenhouse')))

@@ -38,16 +38,6 @@
     "route_evidence_url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Director--Data-Science---Earnings-Innovation---Automation_R-2476839"
   },
   {
-    "company": "Wakefern Food Corp.",
-    "industry": "Consumer & Retail",
-    "career_url": "https://www2.wakefern.com/careers/",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
-  },
-  {
     "company": "Total Wine & More",
     "industry": "Consumer & Retail",
     "career_url": "https://careers.totalwine.com/",
@@ -71,16 +61,6 @@
     "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate public endpoint; live schema and access pending, no approval.",
     "route_evidence_url": "https://www.amazon.jobs/en/search",
     "feed_url": "https://www.amazon.jobs/en/search.json"
-  },
-  {
-    "company": "Wayfair",
-    "industry": "E-commerce",
-    "career_url": "https://www.wayfair.com/careers/jobs",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "McGraw Hill",
@@ -118,16 +98,6 @@
     "legacy": false,
     "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. External Workday listings use umd.wd1.myworkdayjobs.com/UMCP. Workday candidate feed configured; access and identity validation pending.",
     "feed_url": "https://umd.wd1.myworkdayjobs.com/UMCP"
-  },
-  {
-    "company": "University of Minnesota",
-    "industry": "Education & Research",
-    "career_url": "https://hr.umn.edu/jobs/Find-Job/Search-UMN-Jobs",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Universal Creative",
@@ -209,11 +179,15 @@
     "company": "Goldman Sachs",
     "industry": "Financial Services",
     "career_url": "https://higher.gs.com/results",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Priority employer: official detail URL pattern observed. Listing rendering, JobPosting JSON-LD, pagination, current vacancy status and automated access unverified; use reviewed-web fallback if blocked.",
+    "job_link_regex": "^/roles/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100,
+    "route_evidence_url": "https://higher.gs.com/roles/188069"
   },
   {
     "company": "Interactive Brokers",
@@ -331,16 +305,6 @@
     "max_pages": 100
   },
   {
-    "company": "Matrix Global",
-    "industry": "Financial Services",
-    "career_url": "https://www.matrix-globalservices.com/jobs/",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Assumed Matrix Global Services / Matrix USA; confirm employer identity."
-  },
-  {
     "company": "Block (Square)",
     "industry": "Financial Services",
     "career_url": "https://block.xyz/careers/jobs",
@@ -390,12 +354,16 @@
   {
     "company": "HiLabs",
     "industry": "AI",
-    "career_url": "https://www.hilabs.com/careers/all-open-positions",
-    "adapter": "manual",
+    "career_url": "https://www.hilabs.com/careers/all-open-positions?location=usa",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Priority employer: official detail URL pattern observed. Listing rendering, JobPosting JSON-LD, pagination, current vacancy status and automated access unverified; use reviewed-web fallback if blocked.",
+    "job_link_regex": "^/careers/all-open-positions/[^/]+/[^/]+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100,
+    "route_evidence_url": "https://www.hilabs.com/careers/all-open-positions/Principal-Solutions-Consultant/r6casjwbgawb8f90zdv626oe"
   },
   {
     "company": "Child Mind Institute",
@@ -405,7 +373,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  | Priority employer: official career page links ADP Workforce Now; automated ADP access and org mapping not verified; reviewed-web fallback."
   },
   {
     "company": "Red Cross",
@@ -503,32 +471,16 @@
   {
     "company": "PwC",
     "industry": "IT Consulting & Professional Services",
-    "career_url": "https://jobs.us.pwc.com/",
-    "adapter": "manual",
+    "career_url": "https://jobs.us.pwc.com/en/search-jobs",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
-  },
-  {
-    "company": "Infosys",
-    "industry": "IT Consulting & Professional Services",
-    "career_url": "https://www.infosys.com/careers/usa/",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
-  },
-  {
-    "company": "Mphasis",
-    "industry": "IT Consulting & Professional Services",
-    "career_url": "https://careers.mphasis.com/home/hot-jobs/location-search/usa.html",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Priority employer: official detail URL pattern observed. Listing rendering, JobPosting JSON-LD, pagination, current vacancy status and automated access unverified; use reviewed-web fallback if blocked.",
+    "job_link_regex": "^/(?:en/)?job/[^/]+/[^/]+/\\d+/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100,
+    "route_evidence_url": "https://jobs.us.pwc.com/en/job/new-york/deals-deal-valuation-experienced-associate/932/95349737504"
   },
   {
     "company": "Vertiv",
@@ -542,16 +494,6 @@
     "feed_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
     "route_evidence_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
     "route_evidence_status": "candidate_board_or_frontend; live retrieval unverified"
-  },
-  {
-    "company": "Teamficient",
-    "industry": "IT Consulting & Professional Services",
-    "career_url": "https://teamficient.com/careers",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Accenture",
@@ -712,16 +654,6 @@
     "route_evidence_url": "https://qualcomm.wd12.myworkdayjobs.com/External/job/San-Diego-USA/Staff-Memory-Controller-Architecture-and-Design-Engineer_3094624"
   },
   {
-    "company": "Ebara Technologies",
-    "industry": "Semiconductors & Advanced Manufacturing",
-    "career_url": "https://www.ebaratech.com/about-ebara/hr/",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
-  },
-  {
     "company": "Entegris",
     "industry": "Semiconductors & Advanced Manufacturing",
     "career_url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers",
@@ -866,16 +798,6 @@
     "route_evidence_url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Enterprise-Account-Manager--Public-Sector---_1198181-1"
   },
   {
-    "company": "IBM",
-    "industry": "Software & Technology",
-    "career_url": "https://www.ibm.com/careers/search",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
-  },
-  {
     "company": "Apple",
     "industry": "Software & Technology",
     "career_url": "https://www.apple.com/careers/us/",
@@ -911,12 +833,16 @@
   {
     "company": "Google",
     "industry": "Software & Technology",
-    "career_url": "https://www.google.com/about/careers/applications/jobs/results/",
-    "adapter": "manual",
+    "career_url": "https://www.google.com/about/careers/applications/jobs/results/?location=United+States",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Priority employer: official detail URL pattern observed. Listing rendering, JobPosting JSON-LD, pagination, current vacancy status and automated access unverified; use reviewed-web fallback if blocked.",
+    "job_link_regex": "^/about/careers/applications/jobs/results/\\d+(?:-[^/]*)?/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100,
+    "route_evidence_url": "https://www.google.com/about/careers/applications/jobs/results/106684387621249734-software-engineer?location=United+States&page=3&q=health"
   },
   {
     "company": "Meta",
@@ -926,7 +852,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Priority employer: official board inaccessible in web retrieval; keep manual verification, never assume no openings."
   },
   {
     "company": "Everpure",
@@ -1042,24 +968,18 @@
     "max_pages": 100
   },
   {
-    "company": "Royal Carribean",
-    "industry": "Transportation",
-    "career_url": "https://careers.royalcaribbeangroup.com/careers/",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Royal Caribbean Group; filter relevant employing entity."
-  },
-  {
     "company": "Uber",
     "industry": "Transportation",
-    "career_url": "https://www.uber.com/us/en/careers/list/",
-    "adapter": "manual",
+    "career_url": "https://jobs.uber.com/en/jobs/",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | Priority employer: official detail URL pattern observed. Listing rendering, JobPosting JSON-LD, pagination, current vacancy status and automated access unverified; use reviewed-web fallback if blocked.",
+    "job_link_regex": "^/en/jobs/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100,
+    "route_evidence_url": "https://jobs.uber.com/en/jobs/303100/"
   },
   {
     "company": "PG&E",
@@ -1108,35 +1028,5 @@
     "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | 2026-12-05 official board or employer-hosted detail found; API access, permissions and pagination unverified.",
     "feed_url": "https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT",
     "source_evidence": "https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/Product-Systems-Analyst_20189564"
-  },
-  {
-    "company": "Marketer.tech",
-    "industry": "Software & Technology",
-    "career_url": "https://careers.marketer.tech/",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": true,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
-  },
-  {
-    "company": "Staffer.ai",
-    "industry": "IT Consulting & Professional Services",
-    "career_url": "https://careers.staffer.ai/connect/dashboard",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": true,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
-  },
-  {
-    "company": "Yield Engineering Systems",
-    "industry": "Semiconductors & Advanced Manufacturing",
-    "career_url": "https://staging.yieldengineering.com/company/careers/",
-    "adapter": "manual",
-    "board": "",
-    "approved_for_fetch": false,
-    "legacy": true,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   }
 ]

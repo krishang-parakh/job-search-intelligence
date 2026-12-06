@@ -62,7 +62,7 @@ def probe(co):
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--live',action='store_true',help='Only probe employers explicitly approved in config; check site terms first');ap.add_argument('--company',action='append');ap.add_argument('--output',type=Path,default=ROOT/'data'/'qa_healthcheck.json');ap.add_argument('--skip-unit-tests',action='store_true');args=ap.parse_args()
     companies=json.loads((ROOT/'config/companies.json').read_text());rules=json.loads((ROOT/'config/rules.json').read_text());names=[c['company'].casefold() for c in companies]
-    checks={'registry_94_unique':len(companies)==len(set(names))==94,'https_urls':all(urlparse(c.get('career_url') or '').scheme=='https' and urlparse(c['career_url']).hostname for c in companies),'fit_weights':sum(rules['fit_weights'].values())==100,'priority_weights':sum(rules['priority_weights'].values())==100,'manual_only':rules.get('manual_only') is True,'paid_services_disabled':rules.get('paid_services') is False,'pipeline_present':(ROOT/'pipeline.py').is_file()}
+    checks={'registry_81_unique':len(companies)==len(set(names))==81,'https_urls':all(urlparse(c.get('career_url') or '').scheme=='https' and urlparse(c['career_url']).hostname for c in companies),'fit_weights':sum(rules['fit_weights'].values())==100,'priority_weights':sum(rules['priority_weights'].values())==100,'manual_only':rules.get('manual_only') is True,'paid_services_disabled':rules.get('paid_services') is False,'pipeline_present':(ROOT/'pipeline.py').is_file()}
     rows=[]
     for co in companies:
         if args.company and co['company'] not in args.company:continue

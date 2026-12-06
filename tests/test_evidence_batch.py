@@ -14,11 +14,11 @@ class EvidenceBatch(unittest.TestCase):
         r=dict(us_eligible='yes',experience_eligible='yes',mandatory_eligible='yes',sponsorship_status='confirmed',sponsorship_evidence=self.url,date_evidence=self.url,reason='fixture',skills=100,responsibilities=100,achievements=100,experience=100,industry_score=100,education=100,network='',hiring='',sponsorship_score=100,freshness_score=100)
         return dict(as_of=p.today().isoformat(),jobs=[dict(job=j,review=r)],coverage=[dict(company='Apple',coverage='Partial',detail='sample',source_url=self.url)])
     def test_two_runs(self):
-        b=self.batch();a=run_batch(self.c,b);self.assertEqual(a['queues'],{'new_qualifying':1});self.assertEqual(a['employers_not_started'],93)
+        b=self.batch();a=run_batch(self.c,b);self.assertEqual(a['queues'],{'new_qualifying':1});self.assertEqual(a['employers_not_started'],80)
         jid=self.c.execute('select job_id from jobs').fetchone()[0];p.mark_reported(self.c,[jid]);self.c.close();self.c=p.db(self.root/'qa.db')
         second=run_batch(self.c,b);self.assertEqual(second['queues'],{'previously_reported':1});self.assertEqual(self.c.execute('select count(*) from jobs').fetchone()[0],1)
         with patch.object(p,'DATA',self.root):r=p.report(self.c)
-        self.assertFalse(r['coverage_complete']);self.assertFalse(r['new_jobs']);self.assertEqual(len(r['coverage']),94)
+        self.assertFalse(r['coverage_complete']);self.assertFalse(r['new_jobs']);self.assertEqual(len(r['coverage']),81)
     def test_no_complete_claim(self):
         b=self.batch();b['coverage'][0]['coverage']='Complete'
         with self.assertRaises(ValueError):run_batch(self.c,b)

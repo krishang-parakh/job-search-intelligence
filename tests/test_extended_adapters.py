@@ -11,8 +11,8 @@ class ExtendedAdapters(unittest.TestCase):
     def co(self,kind,board='fixture'):
         return dict(company='Apple',adapter=kind,board=board,career_url='https://example.invalid/jobs')
     def test_registry_count_and_approval(self):
-        self.assertEqual(len(p.COMPANIES),94)
-        self.assertEqual(sum(c['adapter'] in q.SUPPORTED for c in p.COMPANIES),74)
+        self.assertEqual(len(p.COMPANIES),81)
+        self.assertEqual(sum(c['adapter'] in q.SUPPORTED for c in p.COMPANIES),79)
         self.assertFalse(any(c['approved_for_fetch'] for c in p.COMPANIES))
     def test_oracle_detail(self):
         co=self.co('oracle','CX')

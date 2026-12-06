@@ -261,7 +261,8 @@ def export(c):
             writer=csv.writer(f);writer.writerow(fields);writer.writerows(rows_for(c,tab))
     # Full descriptions remain local; supply relevant rows to Deep Research intentionally.
     with (DATA/'research_input.jsonl').open('w',encoding='utf-8') as f:
-        for r in c.execute('SELECT * FROM jobs'):f.write(json.dumps(dict(r),ensure_ascii=False)+'\n')
+        for r in c.execute('SELECT * FROM jobs'):
+            if r['company'] in COMP:f.write(json.dumps(dict(r),ensure_ascii=False)+'\n')
     with (DATA/'review_template.csv').open('w',newline='',encoding='utf-8') as f:csv.writer(f).writerow(REVIEW_FIELDS)
     with (DATA/'job_import_template.csv').open('w',newline='',encoding='utf-8') as f:csv.writer(f).writerow(JOB_FIELDS)
     return str(DATA)
@@ -271,8 +272,10 @@ def report(c):
     export(c)
     cols='j.job_id,j.company,j.title,j.location,j.official_url,j.original_posted,j.reposted_on,r.fit_score,r.priority_score,r.sponsorship_status,r.sponsorship_evidence,r.reason,r.queue'
     rows=[dict(row) for row in c.execute(f"SELECT {cols} FROM jobs j JOIN reviews r USING(job_id) WHERE r.queue IN ('new_qualifying','reposted') ORDER BY CASE WHEN r.priority_score='' THEN 1 ELSE 0 END,CAST(r.priority_score AS REAL) DESC,CAST(r.fit_score AS REAL) DESC,j.original_posted DESC,j.job_id")]
+    rows=[row for row in rows if row['company'] in COMP]
     latest=c.execute('SELECT run_id,live,completed_at FROM runs ORDER BY rowid DESC LIMIT 1').fetchone()
     coverage=[] if latest is None else [dict(row) for row in c.execute('SELECT company,coverage,count,detail FROM coverage WHERE run_id=? ORDER BY company',(latest['run_id'],))]
+    coverage=[row for row in coverage if row['company'] in COMP]
     complete=bool(latest and latest['live'] and latest['completed_at'] and len(coverage)==len(COMPANIES) and all(x['coverage']=='Complete' for x in coverage))
     return {'new_jobs':[x for x in rows if x['queue']=='new_qualifying'],'reposts':[x for x in rows if x['queue']=='reposted'],'coverage_complete':complete,'coverage':coverage,'note':'Incomplete coverage is not evidence of zero vacancies. Mark reported only after delivery.'}
 

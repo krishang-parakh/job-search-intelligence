@@ -66,7 +66,7 @@ class Plumbing(unittest.TestCase):
         self.assertEqual(r['coverage'],{'Not Started':2});self.assertIsNotNone(self.c.execute('select completed_at from runs').fetchone()[0])
     def test_dry_runs_do_not_create_jobs(self):
         for _ in range(2):p.scan(self.c)
-        self.assertEqual(self.c.execute('select count(*) from coverage').fetchone()[0],188);self.assertEqual(self.c.execute('select count(*) from jobs').fetchone()[0],0)
+        self.assertEqual(self.c.execute('select count(*) from coverage').fetchone()[0],162);self.assertEqual(self.c.execute('select count(*) from jobs').fetchone()[0],0)
     def test_unknown_count_not_zero(self):
         p.scan(self.c);self.assertEqual(self.c.execute('select distinct count from coverage').fetchall()[0][0],'')
     def test_sheets_idempotent(self):
