@@ -13,11 +13,13 @@
     "company": "Bose",
     "industry": "Consumer & Retail",
     "career_url": "https://careers.bose.com/us/en/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "Bose_Careers",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  | 2026-12-05 official board or employer-hosted detail found; API access, permissions and pagination unverified.",
+    "feed_url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers",
+    "source_evidence": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/Audio-AI-Research-Scientist---Audio-Source-Separation_R29335"
   },
   {
     "company": "Walmart",
@@ -359,21 +361,25 @@
     "company": "Red Cross",
     "industry": "Healthcare & Life Sciences",
     "career_url": "https://www.redcross.org/about-us/careers.html",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "American_Red_Cross_Careers",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  | 2026-12-05 official board or employer-hosted detail found; API access, permissions and pagination unverified.",
+    "feed_url": "https://americanredcross.wd1.myworkdayjobs.com/American_Red_Cross_Careers",
+    "source_evidence": "https://www.redcross.org/about-us/careers.html"
   },
   {
     "company": "Rochester Regional",
     "industry": "Healthcare & Life Sciences",
     "career_url": "https://careers.rochesterregional.org/jobs/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "RRH",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | 2026-12-05 official board or employer-hosted detail found; API access, permissions and pagination unverified.",
+    "feed_url": "https://rrhs.wd5.myworkdayjobs.com/RRH",
+    "source_evidence": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman-Campus/Onboarding-and-Experience-Specialist_REQ_243491"
   },
   {
     "company": "Reveleer",
@@ -808,11 +814,13 @@
     "company": "Everpure",
     "industry": "Software & Technology",
     "career_url": "https://www.everpuredata.com/company/careers/opportunities.html",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "greenhouse",
+    "board": "purestorage",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  | 2026-12-05 official board or employer-hosted detail found; API access, permissions and pagination unverified.",
+    "feed_url": "https://job-boards.greenhouse.io/purestorage/",
+    "source_evidence": "https://job-boards.greenhouse.io/purestorage/"
   },
   {
     "company": "Microsoft",
@@ -958,11 +966,13 @@
     "company": "Cardinal Health",
     "industry": "Healthcare & Life Sciences",
     "career_url": "https://jobs.cardinalhealth.com/search/searchjobs",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "EXT",
     "approved_for_fetch": false,
     "legacy": true,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. | 2026-12-05 official board or employer-hosted detail found; API access, permissions and pagination unverified.",
+    "feed_url": "https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT",
+    "source_evidence": "https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/Product-Systems-Analyst_20189564"
   },
   {
     "company": "Marketer.tech",

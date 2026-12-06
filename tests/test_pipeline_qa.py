@@ -20,6 +20,9 @@ class PipelineQA(unittest.TestCase):
         r.update(changes); return p.score(self.c, r)
     def company(self, adapter):
         return dict(company='Apple', adapter=adapter, board='fixture', career_url='https://example.invalid', approved_for_fetch=True)
+    def test_sponsorship_conflict_cannot_qualify(self):
+        jid=self.job(description='We do not offer visa sponsorship.')
+        self.assertEqual(self.review(jid)['queue'],'verification')
     def test_registry_unique_complete(self):
         self.assertEqual(len(p.COMPANIES), 94)
         self.assertEqual(len({r['company'].casefold() for r in p.COMPANIES}), 94)

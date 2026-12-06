@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse, csv, hashlib, html, json, os, re, sqlite3, uuid, math
 from transport import public_json
+from sponsorship import signals as sponsorship_signals
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -182,6 +183,7 @@ def score(c,r, *, commit=True):
     recent_repost=bool(j['reposted_on'] and (today()-timedelta(days=RULES['freshness_days']-1)).isoformat()<=j['reposted_on']<=today().isoformat())
     if 'no' in gates or sponsor=='incompatible' or (fit is not None and fit<RULES['minimum_fit']): queue='excluded'
     elif fit is None or any(g!='yes' for g in gates) or sponsor not in RULES['sponsorship_allowed'] or not r.get('sponsorship_evidence') or not r.get('reason'):queue='verification'
+    elif sponsorship_signals(j['description'])['negative']:queue='verification'
     elif not j['description'] or j['active_status']!='verified_active' or not j['active_evidence'] or not j['official_url'] or not r.get('date_evidence'):queue='verification'
     elif j['date_confidence'] not in ('high','medium') or not j['original_posted'] or j['original_posted']>today().isoformat():queue='verification'
     elif c.execute('SELECT 1 FROM identity_conflicts WHERE job_id=?',(j['job_id'],)).fetchone():queue='verification'

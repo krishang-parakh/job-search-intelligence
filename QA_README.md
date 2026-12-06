@@ -1,6 +1,6 @@
 # Job Search Intelligence v2.0 — core-first QA
 
-No additional paid services. Gmail is excluded. Public-web recruiter discovery, job-linked hiring intelligence, LinkedIn CSV referrals and draft outreach remain optional enrichment; none is required for job eligibility. No email sending, application submission, or recurring schedule.
+No additional paid services. Gmail is excluded. Public-web recruiter discovery, job-linked hiring intelligence, LinkedIn CSV referrals and draft outreach remain optional enrichment; none is required for job eligibility. No email sending or application submission. Python execution remains manual; a separately authorized daily ChatGPT web-assisted task was enabled for the 94-employer registry. This task does not run the Python collector.
 
 ## Install and test
 
@@ -12,7 +12,7 @@ python -m unittest discover -s tests -v
 python qa_healthcheck.py
 ```
 
-The offline health check deliberately exits nonzero while live coverage is not certified. The test suite passes 76 tests on the 2026-12-05 local build. All tests use synthetic fixtures; see the separate real-data smoke test record. Direct HTTP DNS resolution was blocked in the authoring runtime. Do not treat a passing fixture suite as verification of live websites.
+The offline health check deliberately exits nonzero while live coverage is not certified. The test suite passes 88 tests on the 2026-12-05 local build. All tests use synthetic fixtures; see the separate real-data smoke test record. Direct HTTP DNS resolution was blocked in the authoring runtime. Do not treat a passing fixture suite as verification of live websites.
 
 ## Core execution
 
@@ -30,4 +30,6 @@ The public-web sample on December 5, 2026 covered four employers, four unique re
 
 Google Sheets connector access was verified separately. Local service-account synchronization requires its own authorized credentials and live test. The sheet planner rejects duplicate IDs/header mismatches and preserves user-owned history; fixture tests do not certify live sync. No test records were uploaded to the production Sheet.
 
-Current registry: 94 entries, 33 candidate configured extraction routes, 32 with a corresponding parser family (including 13 unverified HTML routes), 61 unsupported/manual, zero automated fetch approvals. No exhaustive employer coverage certified. Do not launch comprehensive Deep Research on the basis of test counts alone.
+Current registry: 94 entries, 38 candidate configured extraction routes, 37 with a corresponding parser family (including 13 unverified HTML routes), 56 unsupported/manual, zero automated fetch approvals. No exhaustive employer coverage certified. Do not launch comprehensive Deep Research on the basis of test counts alone.
+
+Sponsorship triage: `sponsorship.py` flags contradictory job text for verification and accepts official DOL disclosure CSV rows only for exact reviewed legal names and comparable SOC codes, certified H-1B LCAs within 730 days. This produces evidence candidates, not petition approvals or automatic current-role sponsorship. No live DOL download has been validated. Official disclosure source: https://www.dol.gov/agencies/eta/foreign-labor/performance. The five new employer routes are Bose, Rochester Regional, Cardinal Health, American Red Cross, and Everpure. Live API access remains unverified.
