@@ -11,3 +11,8 @@ data/
 *.key
 __pycache__/
 .venv/
+
+# Private LinkedIn export inputs and derived records
+private_data/
+*LinkedInDataExport*
+*.zip
