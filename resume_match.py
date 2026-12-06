@@ -9,41 +9,18 @@ def clean(s):
     return ' '.join(html.unescape(re.sub(r'<[^>]*>',' ',str(s or ''))).lower().split())
 def hits(text,terms):
     return [t for t in terms if re.search(r'(?<!\w)'+re.escape(t.lower())+r'(?!\w)',text)]
-def location_signal(location):
-    """Conservative positive evidence; ambiguous city/state pairs remain unknown."""
-    s=str(location or '')
-    try:
-        obj=json.loads(s)
-    except (ValueError,TypeError):
-        obj=None
-    def countries(x):
-        if isinstance(x,dict):
-            for k,v in x.items():
-                if k=='addressCountry':
-                    yield str(v).lower()
-                else:
-                    yield from countries(v)
-        elif isinstance(x,list):
-            for v in x:yield from countries(v)
-    c=set(countries(obj))
-    if c:
-        return 'us' if c & {'us','usa','united states','united states of america'} else 'non_us'
-    if re.search(r'\b(?:united states|usa)\b',s,re.I) or re.search(r'\bUS\b',s):
-        return 'us'
-    if re.search(r'\b(?:India|Spain|Israel|Netherlands|Germany|Canada|United Kingdom|Ireland|France|Japan|Singapore|Australia|Amsterdam|Bengaluru|Toronto|London|Dublin)\b',s,re.I):
-        return 'non_us'
-    return 'unknown'
+from location_policy import classify
 
 def evaluate(job,profile):
     title=clean(job.get('title'));desc=clean(job.get('description'))
     if re.search(r'\b(senior|sr\.?|principal|staff|director|architect|lead|head|vice president)\b',title):
         return {'status':'seniority_review','fit_score':None}
     if not hits(title,profile['target_titles']):return {'status':'role_mismatch','fit_score':None}
-    loc=location_signal(job.get('location'))
+    loc,loc_evidence=classify(job.get('location'),desc,job.get('verified_location_scope'))
     if loc=='non_us':return {'status':'non_us','fit_score':None}
     if re.search(r'\b(?:intern|internship)\b',title) and not profile.get('include_internships',False):
         return {'status':'internship_review','fit_score':None}
-    if not desc:return {'status':'description_required','fit_score':None}
+    if not desc:return {'status':'description_required','fit_score':None,'location_signal':loc,'location_evidence':loc_evidence}
     if signals(desc)['negative']:return {'status':'sponsorship_restriction','fit_score':None}
     posted=str(job.get('original_posted') or '')[:10]
     if posted:
@@ -68,7 +45,7 @@ def evaluate(job,profile):
         options.append({'variant':variant['name'],'fit_score':round(sum(scores.values()),1),'evidence':evidence,'components':scores})
     best=max(options,key=lambda x:x['fit_score'])
     return {**best,'status':'verification' if best['fit_score']>=profile.get('minimum_fit',75) else 'below_threshold',
-            'location_signal':loc,'years_detected':years,'sponsorship_signal':signals(desc)['status'],
+            'location_signal':loc,'location_evidence':loc_evidence,'years_detected':years,'sponsorship_signal':signals(desc)['status'],
             'gaps':['Verify required qualifications and US location','Verify original posting date and live application','Verify comparable employer sponsorship evidence'],
             'method':'heuristic keyword evidence; not a semantic or confirmed match'}
 def shortlist(artifact,profile):
