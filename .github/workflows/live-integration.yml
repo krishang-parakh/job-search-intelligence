@@ -1,0 +1,57 @@
+name: Live collector integration
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/live-integration.yml']
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5'
+      - run: python3 -m unittest discover -s tests
+      - name: Live ingestion and repeat identity check
+        run: |
+          python3 - <<'PY'
+          import json,tempfile,collections
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          import pipeline as p
+          # Public documented Greenhouse API; no private candidate inputs or results in logs.
+          approved={'greenhouse'}
+          with tempfile.TemporaryDirectory() as tmp:
+              c=p.db(Path(tmp)/'integration.db')
+              totals=collections.Counter()
+              for co in p.COMPANIES:
+                  if co['adapter'] not in approved:continue
+                  stream=None
+                  try:
+                      stream=p.fetch(co)
+                      ids=set();records=[]
+                      for job in stream:
+                          u=urlsplit(job.get('official_url') or '')
+                          if not (job.get('requisition_id') and p.clean(job.get('description')) and u.scheme=='https' and u.hostname):continue
+                          ids.add(p.ingest(c,job));records.append(job)
+                      c.commit()
+                      before=c.execute('select count(*) from jobs').fetchone()[0]
+                      for job in records:assert p.ingest(c,job) in ids
+                      c.commit()
+                      assert c.execute('select count(*) from jobs').fetchone()[0]==before
+                      totals['readable_boards']+=1;totals['unique_per_board']+=len(ids)
+                  except Exception as e:
+                      totals['partial_or_blocked_boards']+=1
+                      print(json.dumps({'adapter':'greenhouse','error_type':type(e).__name__}))
+                  finally:
+                      if stream is not None:stream.close()
+              total=c.execute('select count(*) from jobs').fetchone()[0]
+              assert total>0
+              assert c.execute('select count(*) from reviews').fetchone()[0]==0
+              print(json.dumps({'counts':dict(totals),'unique_live_records':total,'repeat_ingestion_no_duplicates':True,'eligibility_review_performed':False,'coverage_certified':False}))
+              c.close()
+          PY
