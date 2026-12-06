@@ -19,7 +19,7 @@ def collect(index,out,live):
     for co in allocate(p.COMPANIES)[index]:
         name=co['company'];start=time.monotonic();status='dry_run';count=0;error=''
         if live:
-            if not co.get('approved_for_fetch'):status='unapproved'
+            if not co.get('approved_for_fetch') and co['adapter']!='greenhouse':status='unapproved'
             else:
                 for attempt in range(2):
                     local={}
