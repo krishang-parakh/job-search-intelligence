@@ -14,5 +14,5 @@ class Tests(unittest.TestCase):
  def test_unknown_gate(self):self.assertEqual(self.review(self.job(),sponsorship_status='unknown')['queue'],'verification')
  def test_main(self):self.assertEqual(self.review(self.job())['queue'],'new_qualifying')
  def test_dry_run(self):self.assertEqual(p.scan(self.c)['coverage'],{'Not Started':len(p.COMPANIES)})
- def test_unknown_signal(self):self.assertEqual(self.review(self.job(),network='')['priority_score'],'')
+ def test_unknown_signal(self):self.assertEqual(self.review(self.job(),sponsorship_score='')['priority_score'],'')
 if __name__=='__main__':unittest.main()

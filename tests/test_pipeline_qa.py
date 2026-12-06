@@ -32,7 +32,7 @@ class PipelineQA(unittest.TestCase):
     def test_workday_adapter_required(self):
         # Contract test: these configured sources require a real parser.
         with patch.object(p,'http_json',return_value={'total':0,'jobPostings':[]}):
-            self.assertEqual(list(p.fetch(self.company('workday'))),[])
+            self.assertEqual(list(p.fetch(dict(self.company('workday'),career_url='https://fixture.wd1.myworkdayjobs.com/External',board='External'))),[])
     def test_no_network_when_unapproved(self):
         with patch.object(p,'fetch',side_effect=AssertionError('unexpected network')) as f:
             result=p.scan(self.c,True)
@@ -90,7 +90,8 @@ class PipelineQA(unittest.TestCase):
         self.assertEqual(self.review(jid)['queue'],'verification')
     def test_repeat_review_not_new(self):
         jid=self.job(); self.assertEqual(self.review(jid)['queue'],'new_qualifying')
-        # A repeat review must not re-emit an already reported job. A report marker is currently missing.
+        # A job becomes previously reported only after successful report delivery.
+        p.mark_reported(self.c,[jid])
         self.assertNotEqual(self.review(jid)['queue'],'new_qualifying')
     def test_unverified_active_status(self):
         self.assertEqual(self.review(self.job(active_status='listed'))['queue'],'verification')

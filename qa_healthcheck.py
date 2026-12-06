@@ -5,7 +5,8 @@ from urllib.parse import urlparse, urljoin
 from urllib.robotparser import RobotFileParser
 ROOT=Path(__file__).resolve().parent
 AGENT='JobSearchIntelligenceQA/2.0'
-SUPPORTED={'greenhouse','ashby','lever'}
+SUPPORTED={'greenhouse','ashby','lever','workday','public_html'}
+JSON_FEEDS={'greenhouse','ashby','lever'}
 
 def checked_get(url, session):
     """Conservative HTTP-only probe; require robots guidance; no auth, bypass or retry storms."""
@@ -35,7 +36,7 @@ def probe(co):
         elif a=='ashby':url=f'https://api.ashbyhq.com/posting-api/job-board/{b}'
         elif a=='lever':url=f'https://api.lever.co/v0/postings/{b}?mode=json&limit=100&skip=0'
         resp=checked_get(url,s)
-        if a in SUPPORTED:
+        if a in JSON_FEEDS:
             data=resp.json(); jobs=data if a=='lever' else data.get('jobs')
             if not isinstance(jobs,list):raise ValueError('Invalid feed schema')
             if a=='ashby':jobs=[j for j in jobs if j.get('isListed') is not False]

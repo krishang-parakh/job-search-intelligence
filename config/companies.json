@@ -2,12 +2,12 @@
   {
     "company": "Intrinsic",
     "industry": "AI",
-    "career_url": "https://www.intrinsic.ai/careers",
+    "career_url": "https://www.intrinsic.ai/careers?454b5589_page=1",
     "adapter": "manual",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Assumed Alphabet-origin robotics company Intrinsic AI."
   },
   {
     "company": "Bose",
@@ -17,7 +17,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Walmart",
@@ -27,7 +27,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Wakefern Food Corp.",
@@ -37,7 +37,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Total Wine & More",
@@ -47,7 +47,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Amazon",
@@ -57,7 +57,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Wayfair",
@@ -67,7 +67,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "McGraw Hill",
@@ -77,7 +77,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Pearson",
@@ -87,17 +87,18 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "University of Maryland",
     "industry": "Education & Research",
     "career_url": "https://uhr.umd.edu/work_at_umd",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "UMCP",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. External Workday listings use umd.wd1.myworkdayjobs.com/UMCP. Workday candidate feed configured; access and identity validation pending.",
+    "feed_url": "https://umd.wd1.myworkdayjobs.com/UMCP"
   },
   {
     "company": "University of Minnesota",
@@ -107,7 +108,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Universal Creative",
@@ -117,17 +118,20 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Disney",
     "industry": "Entertainment",
     "career_url": "https://www.disneycareers.com/en/search-jobs/jobsearch-results/?c=US",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/en/job/[^/]+/[^/]+/\\d+/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Barclays",
@@ -137,7 +141,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Broadridge",
@@ -147,27 +151,33 @@
     "board": "Careers",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Capital One",
     "industry": "Financial Services",
     "career_url": "https://www.capitalonecareers.com/search-jobs",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/job/[^/]+/[^/]+/\\d+/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Fidelity Investments",
     "industry": "Financial Services",
     "career_url": "https://jobs.fidelity.com/en/jobs/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/en/jobs/\\d+/[^/]+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Goldman Sachs",
@@ -177,17 +187,17 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Interactive Brokers",
     "industry": "Financial Services",
-    "career_url": "https://job-boards.greenhouse.io/ibkr",
-    "adapter": "greenhouse",
-    "board": "ibkr",
+    "career_url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL",
+    "adapter": "dayforce",
+    "board": "ibgllc/CANDIDATEPORTAL",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Official company career portal points to Dayforce (web audit); adapter not implemented. No live verification."
   },
   {
     "company": "Authorium",
@@ -197,7 +207,7 @@
     "board": "Authorium",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Ashby employer board; official corporate reference: https://authorium.com/careers/."
   },
   {
     "company": "OneMain Financial",
@@ -207,17 +217,18 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "TD Bank",
     "industry": "Financial Services",
     "career_url": "https://careers.td.com/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "TD_Bank_Careers",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate employer-branded ATS route identified via web research; no raw API or scope verification.",
+    "feed_url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers"
   },
   {
     "company": "S&P Global",
@@ -227,7 +238,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Bank of America",
@@ -237,7 +248,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "JPMorgan Chase",
@@ -247,27 +258,31 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Morgan Stanley",
     "industry": "Financial Services",
     "career_url": "https://www.morganstanley.com/careers/career-opportunities-search",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "External",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate employer-branded ATS route identified via web research; no raw API or scope verification.",
+    "feed_url": "https://ms.wd5.myworkdayjobs.com/en-US/External"
   },
   {
     "company": "Webull",
     "industry": "Financial Services",
     "career_url": "https://ats.rippling.com/webull/jobs",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Rippling employer board; official corporate careers reference: https://www.webullcorp.com/about. Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/webull/jobs/[0-9a-f-]+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Matrix Global",
@@ -277,7 +292,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Assumed Matrix Global Services / Matrix USA; confirm employer identity."
   },
   {
     "company": "Block (Square)",
@@ -287,7 +302,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Marsh McLennan",
@@ -297,7 +312,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "NCR Atleos",
@@ -307,17 +322,18 @@
     "board": "ext_atleos_us",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Sony (PlayStation)",
     "industry": "Gaming & Media",
     "career_url": "https://careers.playstation.com/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "greenhouse",
+    "board": "sonyinteractiveentertainmentglobal",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate employer-branded ATS route identified via web research; no raw API or scope verification.",
+    "feed_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal"
   },
   {
     "company": "HiLabs",
@@ -327,7 +343,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Child Mind Institute",
@@ -337,7 +353,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Red Cross",
@@ -347,7 +363,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Rochester Regional",
@@ -357,17 +373,20 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Reveleer",
     "industry": "Healthcare & Life Sciences",
     "career_url": "https://reveleer.breezy.hr/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/p/[a-z0-9-]+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Ascension",
@@ -377,27 +396,33 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Amgen",
     "industry": "Healthcare & Life Sciences",
     "career_url": "https://careers.amgen.com/en/search-jobs/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/en/job/[^/]+/[^/]+/\\d+/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Allegis Group",
     "industry": "IT Consulting & Professional Services",
     "career_url": "https://careers-allegisgroup.icims.com/jobs/search",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/jobs/\\d+/[^/]+/job/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Capgemini",
@@ -407,7 +432,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "PwC",
@@ -417,7 +442,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Infosys",
@@ -427,7 +452,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Mphasis",
@@ -437,7 +462,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Vertiv",
@@ -447,7 +472,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Teamficient",
@@ -457,7 +482,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Accenture",
@@ -467,7 +492,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Deloitte",
@@ -477,7 +502,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "EY",
@@ -487,7 +512,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Wipro",
@@ -497,7 +522,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "BMW Group",
@@ -507,37 +532,42 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Lucid Motors",
     "industry": "Mobility & Automotive",
     "career_url": "https://lucidmotors.com/careers",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "greenhouse",
+    "board": "lucidmotors",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Candidate employer-branded ATS route identified via web research; no raw API or scope verification.",
+    "feed_url": "https://job-boards.greenhouse.io/lucidmotors"
   },
   {
     "company": "Veo",
     "industry": "Mobility & Automotive",
-    "career_url": "https://job-boards.greenhouse.io/veocorporatecareers",
+    "career_url": "https://job-boards.greenhouse.io/veocorporatecareers?gh_src=12169bb34us",
     "adapter": "greenhouse",
     "board": "veocorporatecareers",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Assumed Veo Micromobility; corporate board; field operations board: https://job-boards.greenhouse.io/operationscareers. Corporate and operations boards require separate scope verification.",
+    "additional_board_candidates": [
+      "https://job-boards.greenhouse.io/operationscareers"
+    ]
   },
   {
     "company": "Zoox",
     "industry": "Mobility & Automotive",
     "career_url": "https://zoox.com/careers",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "lever",
+    "board": "zoox",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Candidate employer-branded ATS route identified via web research; no raw API or scope verification.",
+    "feed_url": "https://jobs.lever.co/zoox"
   },
   {
     "company": "GlobalFoundries",
@@ -547,17 +577,18 @@
     "board": "External",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Applied Materials",
     "industry": "Semiconductors & Advanced Manufacturing",
     "career_url": "https://www.appliedmaterials.com/us/en/careers.html",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "External",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate employer-branded ATS route identified via web research; no raw API or scope verification.",
+    "feed_url": "https://amat.wd1.myworkdayjobs.com/en-US/External"
   },
   {
     "company": "NVIDIA",
@@ -567,7 +598,7 @@
     "board": "NVIDIAExternalCareerSite",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Qualcomm",
@@ -577,7 +608,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Ebara Technologies",
@@ -587,7 +618,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Entegris",
@@ -597,7 +628,7 @@
     "board": "EntegrisCareers",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Intel",
@@ -607,7 +638,7 @@
     "board": "External",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Lam Research",
@@ -617,27 +648,31 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Micron",
     "industry": "Semiconductors & Advanced Manufacturing",
     "career_url": "https://www.micron.com/about/careers",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "External",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate employer-branded ATS route identified via web research; no raw API or scope verification.",
+    "feed_url": "https://micron.wd1.myworkdayjobs.com/en-US/External"
   },
   {
     "company": "Nucor",
     "industry": "Semiconductors & Advanced Manufacturing",
     "career_url": "https://jobs.nucor.com/search/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/job/[^/]+/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Texas Instruments",
@@ -647,7 +682,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "SanDisk",
@@ -657,17 +692,18 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "KLA",
     "industry": "Semiconductors & Advanced Manufacturing",
     "career_url": "https://ask.kla-tencor.com/careers",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "Search",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Employer career page; Workday job listings use kla.wd1.myworkdayjobs.com/en-US/Search. Workday candidate feed configured; access and identity validation pending.",
+    "feed_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search"
   },
   {
     "company": "Adobe Research",
@@ -677,17 +713,23 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Adobe-wide Workday board is broader than Adobe Research; team-specific scope filter required.",
+    "additional_board_candidates": [
+      "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced"
+    ]
   },
   {
     "company": "Kaseya",
     "industry": "Software & Technology",
     "career_url": "https://www.kaseya.com/careers/jobs/",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/careers/jobs/id/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Torq",
@@ -697,7 +739,7 @@
     "board": "torq",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "HPE",
@@ -707,7 +749,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "IBM",
@@ -717,7 +759,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Apple",
@@ -727,17 +769,20 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Databricks",
     "industry": "Software & Technology",
     "career_url": "https://www.databricks.com/company/careers/open-positions",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/company/careers/[^/]+/[^/]+-\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Google",
@@ -747,7 +792,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Meta",
@@ -757,7 +802,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Everpure",
@@ -767,7 +812,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
   },
   {
     "company": "Microsoft",
@@ -777,7 +822,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Salesforce",
@@ -787,7 +832,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "SAP",
@@ -797,7 +842,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Snowflake",
@@ -807,7 +852,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "NCR Voyix",
@@ -817,7 +862,7 @@
     "board": "ext_us",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "DHL",
@@ -827,27 +872,33 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Expedia",
     "industry": "Transportation",
     "career_url": "https://careers.expediagroup.com/jobs/?filter%5Bcountry%5D=United+States",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/job/[^/]+/[^/]+/R-\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Carnival Cruises",
     "industry": "Transportation",
     "career_url": "https://jobs.carnivalcorp.com/search-jobs",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Corporate shoreside portal covers multiple brands; filter to Carnival Cruise Line. Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/job/[^/]+/[^/]+/\\d+/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "Royal Carribean",
@@ -857,7 +908,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Royal Caribbean Group; filter relevant employing entity."
   },
   {
     "company": "Uber",
@@ -867,27 +918,31 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "PG&E",
     "industry": "Energy & Utilities",
     "career_url": "https://jobs.pge.com/en/search-jobs",
-    "adapter": "manual",
+    "adapter": "public_html",
     "board": "",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Candidate link pattern derived from a previously sampled official job detail; site-specific pagination/JSON-LD unverified.",
+    "job_link_regex": "^/en/job/[^/]+/[^/]+/\\d+/\\d+/?$",
+    "next_selector": "a[rel=\"next\"]",
+    "max_pages": 100
   },
   {
     "company": "EPRI",
     "industry": "Energy & Utilities",
-    "career_url": "https://vhr-epri.wd1.myworkdayjobs.com/en-US/epricareers",
-    "adapter": "manual",
-    "board": "",
+    "career_url": "https://www.epri.com/#/careers/landing",
+    "adapter": "workday",
+    "board": "epricareers",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Live validation pending"
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. Official careers link referenced by GridEd; ATS: https://vhr-epri.wd1.myworkdayjobs.com/en-US/epricareers. Workday candidate feed configured; access and identity validation pending.",
+    "feed_url": "https://vhr-epri.wd1.myworkdayjobs.com/en-US/epricareers"
   },
   {
     "company": "Blend360",
@@ -897,7 +952,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": true,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Cardinal Health",
@@ -907,7 +962,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": true,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Marketer.tech",
@@ -917,7 +972,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": true,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Staffer.ai",
@@ -927,7 +982,7 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": true,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   },
   {
     "company": "Yield Engineering Systems",
@@ -937,6 +992,6 @@
     "board": "",
     "approved_for_fetch": false,
     "legacy": true,
-    "notes": "Live validation pending"
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
   }
 ]
