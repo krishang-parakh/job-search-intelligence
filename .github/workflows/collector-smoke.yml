@@ -1,0 +1,26 @@
+name: Collector smoke test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/collector-smoke.yml'
+permissions:
+  contents: read
+concurrency:
+  group: collector-smoke
+  cancel-in-progress: false
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install test dependencies
+        run: python3 -m pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5'
+      - name: Run regression suite
+        run: python3 -m unittest discover -s tests
+      - name: Test public HTTPS and job schema
+        run: python3 network_live_probe.py
