@@ -25,11 +25,13 @@
     "company": "Walmart",
     "industry": "Consumer & Retail",
     "career_url": "https://careers.walmart.com/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "WalmartExternal",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Employer-branded ATS posting observed; feed scope, permission and API response unverified.",
+    "feed_url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal",
+    "route_evidence_url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Director--Data-Science---Earnings-Innovation---Automation_R-2476839"
   },
   {
     "company": "Wakefern Food Corp.",
@@ -246,11 +248,13 @@
     "company": "Bank of America",
     "industry": "Financial Services",
     "career_url": "https://careers.bankofamerica.com/en-us/job-search",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "Lateral-US",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test. "
+    "notes": "Career source located via web research 2026-12-05; no live feed or pagination test.  Employer-branded ATS posting observed; feed scope, permission and API response unverified.",
+    "feed_url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US",
+    "route_evidence_url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Commercial-Credit-Analyst-I-II-III_26023652"
   },
   {
     "company": "JPMorgan Chase",
@@ -494,11 +498,13 @@
     "company": "Accenture",
     "industry": "IT Consulting & Professional Services",
     "career_url": "https://www.accenture.com/us-en/careers/jobsearch",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "AccentureCareers",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Employer-branded ATS posting observed; feed scope, permission and API response unverified.",
+    "feed_url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers",
+    "route_evidence_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Atlanta-75-Fifth-Corp/Program-and-Project-Analyst_14949169-1"
   },
   {
     "company": "Deloitte",
@@ -610,11 +616,13 @@
     "company": "Qualcomm",
     "industry": "Semiconductors & Advanced Manufacturing",
     "career_url": "https://careers.qualcomm.com/careers",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "External",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Employer-branded ATS posting observed; feed scope, permission and API response unverified.",
+    "feed_url": "https://qualcomm.wd12.myworkdayjobs.com/en-US/External",
+    "route_evidence_url": "https://qualcomm.wd12.myworkdayjobs.com/External/job/San-Diego-USA/Staff-Memory-Controller-Architecture-and-Design-Engineer_3094624"
   },
   {
     "company": "Ebara Technologies",
@@ -751,11 +759,13 @@
     "company": "HPE",
     "industry": "Software & Technology",
     "career_url": "https://careers.hpe.com/us/en/search-results",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "Jobsathpe",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Employer-branded ATS posting observed; feed scope, permission and API response unverified.",
+    "feed_url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe",
+    "route_evidence_url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Enterprise-Account-Manager--Public-Sector---_1198181-1"
   },
   {
     "company": "IBM",
@@ -836,11 +846,13 @@
     "company": "Salesforce",
     "industry": "Software & Technology",
     "career_url": "https://careers.salesforce.com/en/jobs/",
-    "adapter": "manual",
-    "board": "",
+    "adapter": "workday",
+    "board": "External_Career_Site",
     "approved_for_fetch": false,
     "legacy": false,
-    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested."
+    "notes": "Proposed industry; confirm against original tracker. URL/ATS not live-tested. Employer-branded ATS posting observed; feed scope, permission and API response unverified.",
+    "feed_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
+    "route_evidence_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Account-Solution-Engineer---Enterprise-Nonprofit-Team_JR363934"
   },
   {
     "company": "SAP",

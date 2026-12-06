@@ -30,11 +30,18 @@ def probe(co):
     from bs4 import BeautifulSoup
     with requests.Session() as s:
         s.headers.update({'User-Agent':AGENT,'Accept':'text/html,application/json'})
-        a,b=co['adapter'],co.get('board','');url=co['career_url']
+        a,b=co['adapter'],co.get('board','');url=co.get('feed_url') or co['career_url']
         # One feed request only; never interpret a successful sample as exhaustive coverage.
         if a=='greenhouse':url=f'https://boards-api.greenhouse.io/v1/boards/{b}/jobs?content=true'
         elif a=='ashby':url=f'https://api.ashbyhq.com/posting-api/job-board/{b}'
         elif a=='lever':url=f'https://api.lever.co/v0/postings/{b}?mode=json&limit=100&skip=0'
+        if a=='workday':
+            # Use the actual collector and consume one detail only. Never certify pagination from a sample.
+            from pipeline import fetch
+            stream=fetch(co)
+            try: job=next(stream,None)
+            finally: stream.close()
+            return {'status':'FEED_SAMPLE_READABLE' if job else 'EMPTY_FEED_UNVERIFIED','sample_count':1 if job else 0,'tested_url':url,'exhaustive':False}
         resp=checked_get(url,s)
         if a in JSON_FEEDS:
             data=resp.json(); jobs=data if a=='lever' else data.get('jobs')
