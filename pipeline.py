@@ -27,6 +27,7 @@ def db(path=None):
     for table,fields,key in [('jobs',JOB_FIELDS,['job_id']),('reviews',REVIEW_FIELDS,['job_id']),('coverage',COVER_FIELDS,['run_id','company']),('contacts',CONTACT_FIELDS,['contact_id']),('applications',APPLICATION_FIELDS,['application_id']),('intel',INTEL_FIELDS,['event_id'])]:
         c.execute(f'CREATE TABLE IF NOT EXISTS {table} ('+','.join(f'"{f}" TEXT' for f in fields)+',PRIMARY KEY ('+','.join(key)+'))')
     c.execute('CREATE TABLE IF NOT EXISTS observations (job_id TEXT, seen_at TEXT, payload TEXT, PRIMARY KEY(job_id,seen_at))')
+    c.execute('CREATE TABLE IF NOT EXISTS reported (job_id TEXT PRIMARY KEY, reported_at TEXT NOT NULL)')
     c.commit(); return c
 
 def upsert(c,table,fields,rec,keys):
@@ -90,6 +91,31 @@ def fetch(company):
         for j in raw['jobs']:
             if j.get('isListed') is False:continue
             yield dict(company=n,requisition_id=j.get('id') or '',title=j['title'],location=j.get('location',''),department=j.get('department',''),employment_type=j.get('employmentType',''),official_url=j.get('jobUrl'),source_url=api,description=j.get('descriptionPlain') or j.get('descriptionHtml'),original_posted='',date_confidence='unknown',active_status='listed',active_evidence=api,source_kind='ashby')
+    elif a=='workday':
+        from urllib.parse import urlsplit
+        host=urlsplit(url).netloc
+        tenant=host.split('.')[0]
+        api=f'https://{host}/wday/cxs/{tenant}/{b}'
+        offset=0; seen=set(); expected=None
+        while True:
+            raw=http_json(api+'/jobs',payload={'appliedFacets':{},'limit':20,'offset':offset,'searchText':''})
+            postings=raw.get('jobPostings'); total=raw.get('total')
+            if not isinstance(postings,list) or not isinstance(total,int) or total<0:raise ValueError('Invalid Workday response')
+            if expected is None:expected=total
+            elif expected!=total:raise ValueError('Workday total changed during pagination')
+            if not postings:
+                if offset<expected:raise ValueError('Workday pagination ended prematurely')
+                break
+            for j in postings:
+                path=j.get('externalPath','')
+                if not path.startswith('/job/') or path in seen:raise ValueError('Invalid or duplicate Workday job path')
+                seen.add(path)
+                detail=http_json(api+path).get('jobPostingInfo')
+                if not isinstance(detail,dict):raise ValueError('Missing Workday job detail')
+                yield dict(company=n,requisition_id=detail.get('jobReqId') or path,title=detail.get('title') or j['title'],location=detail.get('location') or j.get('locationsText',''),employment_type=detail.get('timeType',''),official_url=detail.get('externalUrl') or url.rstrip('/')+path,source_url=api+path,description=detail.get('jobDescription',''),original_posted='',date_confidence='unknown',active_status='listed',active_evidence=api+path,source_kind='workday')
+            offset+=len(postings)
+            if offset>=expected:break
+            if offset>=10000:raise ValueError('Workday pagination cap reached')
     else:raise ValueError('No supported approved feed; manual/authorised external export required')
 
 def scan(c,live=False):
@@ -98,7 +124,7 @@ def scan(c,live=False):
         n=co['company']; a=co['adapter']; count=0
         if not live: status='Not Started';detail='Dry run; no network requests'
         elif not co.get('approved_for_fetch'):status='Not Started';detail='Confirm identity, career URL, feed and permission; approve config entry'
-        elif a not in ('greenhouse','lever','ashby'):status='Blocked';detail='No supported public feed adapter; manual import or permitted browser extraction required'
+        elif a not in ('greenhouse','lever','ashby','workday'):status='Blocked';detail='No supported public feed adapter; manual import or permitted browser extraction required'
         else:
             try:
                 for j in fetch(co):ingest(c,j);count+=1
@@ -126,12 +152,20 @@ def score(c,r):
     recent_repost=bool(j['reposted_on'] and (today()-timedelta(days=RULES['freshness_days']-1)).isoformat()<=j['reposted_on']<=today().isoformat())
     if 'no' in gates or sponsor=='incompatible' or (fit is not None and fit<RULES['minimum_fit']): queue='excluded'
     elif fit is None or any(g!='yes' for g in gates) or sponsor not in RULES['sponsorship_allowed'] or not r.get('sponsorship_evidence') or not r.get('reason'):queue='verification'
-    elif j['active_status']!='verified_active' or not j['active_evidence'] or not j['official_url'] or not r.get('date_evidence'):queue='verification'
-    elif recent_repost:queue='reposted'
+    elif not j['description'] or j['active_status']!='verified_active' or not j['active_evidence'] or not j['official_url'] or not r.get('date_evidence'):queue='verification'
     elif j['date_confidence'] not in ('high','medium') or not j['original_posted']:queue='verification'
+    elif recent_repost:queue='reposted'
     elif not recent:queue='outside_window'
+    elif c.execute('SELECT 1 FROM reported WHERE job_id=?',(j['job_id'],)).fetchone():queue='previously_reported'
     else:queue='new_qualifying'
     rec={**r,'fit_score':fit if fit is not None else '', 'priority_score':priority if priority is not None else '', 'queue':queue,'reviewed_on':now()};upsert(c,'reviews',REVIEW_FIELDS,rec,['job_id']);c.commit();return rec
+
+def mark_reported(c,job_ids):
+    for jid in job_ids:
+        row=c.execute('SELECT queue FROM reviews WHERE job_id=?',(jid,)).fetchone()
+        if not row or row['queue']!='new_qualifying':raise ValueError('Only new qualifying jobs can be marked reported')
+        c.execute('INSERT OR IGNORE INTO reported VALUES (?,?)',(jid,now()))
+    c.commit()
 
 def import_csv(c,path,kind):
     with open(path,newline='',encoding='utf-8-sig') as f:rows=list(csv.DictReader(f))
@@ -210,6 +244,7 @@ def main():
     s=sp.add_parser('scan');s.add_argument('--live',action='store_true')
     s=sp.add_parser('import');s.add_argument('kind',choices=['jobs','reviews','contacts','applications','intel']);s.add_argument('path')
     s=sp.add_parser('connections');s.add_argument('path')
+    s=sp.add_parser('mark-reported');s.add_argument('job_ids',nargs='+')
     args=p.parse_args()
     c=db()
     try:
@@ -221,6 +256,7 @@ def main():
         elif args.cmd=='export':result={'export_dir':export(c)}
         elif args.cmd=='sync':result=sheets_sync(c)
         elif args.cmd=='connections':result={'matched':match_connections(args.path)}
+        elif args.cmd=='mark-reported':mark_reported(c,args.job_ids);result={'marked':len(args.job_ids)}
         print(json.dumps(result,indent=2))
     finally:c.close()
 if __name__=='__main__':main()
