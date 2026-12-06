@@ -16,12 +16,23 @@
     "education": 5
   },
   "priority_weights": {
-    "fit": 35,
-    "sponsorship": 20,
-    "network": 20,
-    "hiring": 15,
-    "freshness": 10
+    "fit": 50,
+    "sponsorship": 30,
+    "freshness": 20
   },
   "manual_only": true,
-  "paid_services": false
+  "paid_services": false,
+  "scope": {
+    "job_discovery": true,
+    "job_eligibility": true,
+    "job_sponsorship": true,
+    "job_history": true,
+    "sheets_tracking": true,
+    "referrals": false,
+    "recruiter_discovery": false,
+    "gmail": false,
+    "linkedin_connections": false,
+    "hiring_intelligence": false,
+    "outreach": false
+  }
 }
