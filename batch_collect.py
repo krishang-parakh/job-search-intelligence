@@ -19,7 +19,7 @@ def collect(index,out,live):
     for co in allocate(p.COMPANIES)[index]:
         name=co['company'];start=time.monotonic();status='dry_run';count=0;error=''
         if live:
-            if not co.get('approved_for_fetch') and co['adapter'] not in ('greenhouse','lever','ashby','smartrecruiters','amazon'):status='needs_source_validation'
+            if not co.get('approved_for_fetch') and co['adapter'] not in ('greenhouse','lever','ashby','smartrecruiters','amazon','workday','oracle','phenom','jibe','eightfold','public_html'):status='needs_source_validation'
             else:
                 for attempt in range(2):
                     local={}
@@ -28,7 +28,7 @@ def collect(index,out,live):
                         jobs.update(local);count=len(local);status='listed' if count else 'empty_unverified';error='';break
                     except Exception as e:
                         jobs.update(local);count=len(local);status='partial' if count else 'failed';error=type(e).__name__
-                        if isinstance(e,PermissionError):break
+                        if isinstance(e,(PermissionError,ValueError)):break
                         if attempt==0:time.sleep(2)
         cov.append({'company':name,'adapter':co['adapter'],'status':status,'count':count,'error':error,'attempted_at':p.now(),'seconds':round(time.monotonic()-start,2)})
         atomic(out,{'batch':index,'jobs':list(jobs.values()),'coverage':cov})
