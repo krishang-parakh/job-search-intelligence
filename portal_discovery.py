@@ -21,7 +21,8 @@ def parse_detail(html,url,company):
         try:data=json.loads(tag.get_text())
         except ValueError:continue
         for j in objects(data):
-            req=j.get('identifier',{});req=req.get('value','') if isinstance(req,dict) else str(req)
+            req=j.get('identifier') or '';req=req.get('value','') if isinstance(req,dict) else str(req)
+            req=str(req or '').strip() or 'url:'+urldefrag(url).url
             key=(req,j.get('title'))
             if not j.get('title') or not j.get('description') or key in seen:continue
             seen.add(key)
