@@ -132,7 +132,7 @@ def fetch(company):
                 if type(total) is not int or total<0:raise ValueError('Missing first-page Workday total')
                 expected=total
                 if expected>10000:raise ValueError('Workday board exceeds pagination cap; partition required')
-            elif total!=expected:raise ValueError('Workday total changed or absent during pagination')
+            elif total not in (0, expected):raise ValueError('Workday total changed or absent during pagination')
             if not postings:
                 if offset<expected:raise ValueError('Workday pagination ended prematurely')
                 break
