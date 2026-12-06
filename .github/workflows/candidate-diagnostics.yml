@@ -1,0 +1,77 @@
+name: Candidate adapter diagnostics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/candidate-diagnostics.yml'
+permissions:
+  contents: read
+concurrency:
+  group: candidate-diagnostics
+  cancel-in-progress: false
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        family: [workday, public_html, other]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install diagnostic dependencies
+        run: python3 -m pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5'
+      - name: Read-only candidate samples
+        env:
+          DIAGNOSTIC_FAMILY: ${{ matrix.family }}
+        run: |
+          python3 - <<'PY'
+          import collections,json,os,subprocess,sys,time
+          from pathlib import Path
+          registry=json.loads(Path("config/companies.json").read_text())
+          family=os.environ["DIAGNOSTIC_FAMILY"]
+          other={"amazon","oracle","phenom","jibe","eightfold"}
+          counts=collections.Counter()
+          child="""
+          import json,sys
+          from pipeline import fetch,clean
+          from urllib.parse import urlsplit
+          co=json.loads(sys.argv[1])
+          co["max_pages"]=1
+          stream=None
+          try:
+              stream=fetch(co)
+              job=next(stream,None)
+              if job is None:
+                  status="EMPTY_UNVERIFIED"
+              else:
+                  u=urlsplit(job.get("official_url") or "")
+                  complete=bool(job.get("title") and job.get("requisition_id") and clean(job.get("description")) and u.scheme=="https" and u.hostname)
+                  status="DETAIL_SAMPLE_READABLE" if complete else "INCOMPLETE_DETAIL"
+              print(json.dumps({"status":status}))
+          except Exception as exc:
+              print(json.dumps({"status":"BLOCKED_OR_FAILED","error_type":type(exc).__name__}))
+          finally:
+              if stream is not None:stream.close()
+          """
+          child=__import__("textwrap").dedent(child)
+          for i,co in enumerate(registry):
+              adapter=co["adapter"]
+              if not (adapter==family or family=="other" and adapter in other):
+                  continue
+              try:
+                  result=subprocess.run([sys.executable,"-c",child,json.dumps(co)],capture_output=True,text=True,timeout=24,check=True)
+                  row=json.loads(result.stdout.strip().splitlines()[-1])
+              except subprocess.TimeoutExpired:
+                  row={"status":"TIME_BUDGET_EXCEEDED"}
+              except Exception as exc:
+                  row={"status":"DIAGNOSTIC_FAILED","error_type":type(exc).__name__}
+              counts[row["status"]]+=1
+              print(json.dumps({"route":i,"adapter":adapter,**row}),flush=True)
+              time.sleep(1)
+          print(json.dumps({"family":family,"sample_status_counts":dict(counts),"coverage_certified":False}),flush=True)
+          PY
