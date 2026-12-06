@@ -32,7 +32,7 @@ def discover(co,get=public_request):
     start=co.get('feed_url') or co['career_url'];host=urlsplit(start).netloc
     pattern=co.get('job_link_regex');next_selector=co.get('next_selector')
     if not pattern:raise ValueError('Site-specific job-link regex required')
-    pages=set();jobs=set();page=start;limit=min(int(co.get('max_pages',30)),100)
+    pages=set();jobs=set();failures=0;page=start;limit=min(int(co.get('max_pages',30)),100)
     def safe(href,base):
         result=urldefrag(urljoin(base,href)).url
         return result if urlsplit(result).scheme=='https' and urlsplit(result).netloc==host else None
@@ -47,7 +47,9 @@ def discover(co,get=public_request):
             jobs.add(link)
             if len(jobs)>1000:raise ValueError('Detail cap; source incomplete')
             records=list(parse_detail(get(link).text,link,co['company']))
-            if not records:raise ValueError('Job detail lacks usable structured metadata')
+            if not records:
+                failures+=1
+                continue
             yield from records
         nxt=soup.select_one(next_selector) if next_selector else None
         if not found and not nxt:raise ValueError('No job links; empty/JS shell not verified')
@@ -55,3 +57,4 @@ def discover(co,get=public_request):
             page=safe(nxt.get('href',''),page)
             if not page:raise ValueError('Unsupported pagination URL')
         else:page=None
+    if failures:raise ValueError(f'{failures} job detail(s) lack usable structured metadata; source incomplete')
