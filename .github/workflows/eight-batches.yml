@@ -1,0 +1,58 @@
+name: Eight batch public collection
+on:
+  push:
+    paths:
+      - '.github/workflows/eight-batches.yml'
+      - 'batch_collect.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: eight-batch-public-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        batch: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python batch_collect.py collect --batch ${{ matrix.batch }} --output results/batch-${{ matrix.batch }}.json --live
+        env:
+          LIVE_FETCH_ENABLED: '1'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-batch-${{ matrix.batch }}
+          path: results/batch-*.json
+          retention-days: 1
+  merge:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: public-batch-*
+          path: results
+          merge-multiple: true
+      - run: python batch_collect.py merge --output public-listings.json results/batch-*.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-merged-listings
+          path: public-listings.json
+          retention-days: 1
